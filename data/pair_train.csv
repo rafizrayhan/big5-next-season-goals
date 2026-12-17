@@ -1,0 +1,958 @@
+player,born,min,gls,pk,npg,npxg,squad,comp,pos,season,age,min_next,gls_next,pk_next,npg_next,npxg_next,sh,squad_next,comp_next,pos_next,season_next,age_next
+Aaron Wan-Bissaka,1997,1780,0,0,0,0.1,Manchester Utd,Premier League,DF,2023/24,26,3154,2,0,2,1.2,16,West Ham,Premier League,DF,2024/25,27
+Aarón Martín,1997,1376,0,0,0,0.2,Genoa,Serie A,DF,2023/24,26,3085,0,0,0,0.9,16,Genoa,Serie A,DF,2024/25,27
+Abakar Sylla,2002,1792,2,0,2,1.6,Strasbourg,Ligue 1,DF,2023/24,21,950,1,0,1,0.4,5,Strasbourg,Ligue 1,DF,2024/25,22
+Abde Ezzalzouli,2001,933,1,0,1,2.4000000000000004,Betis,La Liga,FW,2023/24,22,1984,2,0,2,7.2,61,Betis,La Liga,"FW,MF",2024/25,23
+Abdel Abqar,1999,2312,0,0,0,0.5,Alavés,La Liga,DF,2023/24,24,2463,0,0,0,0.9,12,Alavés,La Liga,DF,2024/25,25
+Abdoulaye Doucouré,1993,2629,7,0,7,8.8,Everton,Premier League,"FW,MF",2023/24,30,2564,3,0,3,4.1,31,Everton,Premier League,MF,2024/25,31
+Abdoulaye Touré,1994,2284,2,2,0,1.4,Le Havre,Ligue 1,MF,2023/24,29,2324,10,8,2,2.2,38,Le Havre,Ligue 1,MF,2024/25,30
+Abdul Mumin,1998,1694,1,0,1,0.4,Rayo Vallecano,La Liga,DF,2023/24,25,2017,2,0,2,0.6,10,Rayo Vallecano,La Liga,DF,2024/25,26
+Abner,2000,1400,0,0,0,0.1,Betis,La Liga,DF,2023/24,23,1090,1,0,1,0.6,7,Lyon,Ligue 1,DF,2024/25,24
+Achraf Hakimi,1998,1932,4,0,4,4.2,Paris S-G,Ligue 1,DF,2023/24,25,2066,4,0,4,2.9,32,Paris S-G,Ligue 1,DF,2024/25,26
+Adam Marušić,1992,3100,1,0,1,0.4,Lazio,Serie A,DF,2023/24,31,2337,4,0,4,2.0,23,Lazio,Serie A,DF,2024/25,32
+Adam Masina,1994,1088,0,0,0,0.30000000000000004,Torino,Serie A,DF,2023/24,29,1919,1,0,1,0.7,8,Torino,Serie A,DF,2024/25,30
+Adam Obert,2002,941,0,0,0,0.1,Cagliari,Serie A,DF,2023/24,21,1077,1,0,1,0.9,9,Cagliari,Serie A,DF,2024/25,22
+Adam Smith,1991,2150,0,0,0,0.1,Bournemouth,Premier League,DF,2023/24,32,1590,0,0,0,0.7,3,Bournemouth,Premier League,DF,2024/25,33
+Adam Wharton,2004,1297,0,0,0,0.3,Crystal Palace,Premier League,MF,2023/24,19,1318,0,0,0,0.4,13,Crystal Palace,Premier League,MF,2024/25,20
+Ademola Lookman,1997,1894,11,0,11,9.1,Atalanta,Serie A,"FW,MF",2023/24,26,2247,15,1,14,9.5,81,Atalanta,Serie A,"MF,FW",2024/25,27
+Adri Embarba,1992,2476,3,1,2,3.5,Almería,La Liga,"FW,MF",2023/24,31,1607,1,0,1,2.1,37,Rayo Vallecano,La Liga,"FW,MF",2024/25,32
+Adrian Beck,1997,974,1,0,1,1.7,Heidenheim,Bundesliga,"MF,FW",2023/24,26,1598,4,0,4,3.3,39,Heidenheim,Bundesliga,"MF,FW",2024/25,27
+Adrien Rabiot,1995,2651,5,0,5,3.4,Juventus,Serie A,MF,2023/24,28,2485,9,0,9,7.3,48,Marseille,Ligue 1,MF,2024/25,29
+Adrien Thomasson,1993,1193,1,0,1,3.8,Lens,Ligue 1,MF,2023/24,30,2615,3,0,3,5.9,41,Lens,Ligue 1,MF,2024/25,31
+Adrien Truffert,2001,2145,1,0,1,1.7,Rennes,Ligue 1,DF,2023/24,22,2752,2,0,2,2.3,23,Rennes,Ligue 1,"DF,MF",2024/25,23
+Adrià Pedrosa,1998,1753,1,0,1,0.7,Sevilla,La Liga,DF,2023/24,25,2298,1,0,1,0.9,24,Sevilla,La Liga,DF,2024/25,26
+Aihen Muñoz,1997,1127,0,0,0,0.3,Real Sociedad,La Liga,DF,2023/24,26,1098,0,0,0,0.2,6,Real Sociedad,La Liga,DF,2024/25,27
+Aimar Oroz,2001,2339,2,1,1,2.8,Osasuna,La Liga,MF,2023/24,22,2966,5,1,4,3.5,47,Osasuna,La Liga,MF,2024/25,23
+Ainsley Maitland-Niles,1997,1432,1,1,0,2.2,Lyon,Ligue 1,"DF,MF",2023/24,26,1985,1,0,1,2.9,22,Lyon,Ligue 1,DF,2024/25,27
+Aitor Paredes,2000,2704,1,0,1,1.2,Athletic Club,La Liga,DF,2023/24,23,1812,3,0,3,2.3,6,Athletic Club,La Liga,DF,2024/25,24
+Aitor Ruibal,1996,1017,2,0,2,0.8,Betis,La Liga,"DF,FW",2023/24,27,1313,1,0,1,0.9,16,Betis,La Liga,"DF,FW",2024/25,28
+Akor Adams,2000,2252,8,0,8,12.4,Montpellier,Ligue 1,FW,2023/24,23,1209,3,0,3,4.7,28,Montpellier,Ligue 1,FW,2024/25,24
+Alassane Pléa,1993,1913,7,1,6,6.2,Gladbach,Bundesliga,"FW,MF",2023/24,30,1902,11,1,10,6.6,41,Gladbach,Bundesliga,"MF,FW",2024/25,31
+Albert Guðmundsson,1997,3016,14,4,10,5.8,Genoa,Serie A,"FW,MF",2023/24,26,1273,6,2,4,2.9,25,Fiorentina,Serie A,"FW,MF",2024/25,27
+Albert Sambi Lokonga,1999,1303,1,0,1,0.6,Luton Town,Premier League,MF,2023/24,24,1471,0,0,0,0.9,13,Sevilla,La Liga,MF,2024/25,25
+Alberto Dossena,1998,2977,2,0,2,2.2,Cagliari,Serie A,DF,2023/24,25,1825,0,0,0,0.8,12,Como,Serie A,DF,2024/25,26
+Alberto Grassi,1995,1807,0,0,0,1.1,Empoli,Serie A,MF,2023/24,28,2203,1,0,1,1.0,11,Empoli,Serie A,MF,2024/25,29
+Alberto Moleiro,2003,1803,3,0,3,2.0,Las Palmas,La Liga,"FW,MF",2023/24,20,2714,6,0,6,5.6,68,Las Palmas,La Liga,"FW,MF",2024/25,21
+Alberto Moreno,1992,1484,2,0,2,0.7,Villarreal,La Liga,DF,2023/24,31,1727,0,0,0,0.4,14,Como,Serie A,DF,2024/25,32
+Aleix García,1997,3199,3,0,3,1.8,Girona,La Liga,MF,2023/24,26,1455,3,0,3,1.0,15,Leverkusen,Bundesliga,MF,2024/25,27
+Alejandro Balde,2003,1378,0,0,0,0.1,Barcelona,La Liga,DF,2023/24,20,2284,0,0,0,0.5,12,Barcelona,La Liga,DF,2024/25,21
+Alejandro Garnacho,2004,2565,7,0,7,8.3,Manchester Utd,Premier League,FW,2023/24,19,2199,6,0,6,7.3,84,Manchester Utd,Premier League,"MF,FW",2024/25,20
+Aleksandar Pavlovic,2004,1227,2,0,2,1.2,Bayern Munich,Bundesliga,MF,2023/24,19,1451,1,0,1,0.6,9,Bayern Munich,Bundesliga,MF,2024/25,20
+Aleksandr Golovin,1996,2147,6,0,6,3.4,Monaco,Ligue 1,"MF,FW",2023/24,27,1153,3,0,3,2.3,24,Monaco,Ligue 1,"MF,FW",2024/25,28
+Alessandro Bastoni,1999,2268,1,0,1,1.2,Inter,Serie A,DF,2023/24,24,2333,1,0,1,0.8,12,Inter,Serie A,DF,2024/25,25
+Alessandro Buongiorno,1999,2527,3,0,3,1.6,Torino,Serie A,DF,2023/24,24,1924,1,0,1,0.8,8,Napoli,Serie A,DF,2024/25,25
+Alessandro Deiola,1995,1608,1,0,1,2.5,Cagliari,Serie A,MF,2023/24,28,1432,2,0,2,1.7,18,Cagliari,Serie A,MF,2024/25,29
+Alessandro Vogliacco,1998,1169,0,0,0,0.4,Genoa,Serie A,DF,2023/24,25,1487,2,0,2,1.4000000000000001,6,Parma,Serie A,DF,2024/25,26
+Alessandro Zanoli,2000,973,0,0,0,0.2,Salernitana,Serie A,DF,2023/24,23,1711,1,0,1,0.4,11,Genoa,Serie A,"FW,DF",2024/25,24
+Alessio Romagnoli,1995,2411,0,0,0,0.6,Lazio,Serie A,DF,2023/24,28,2672,2,0,2,2.4,20,Lazio,Serie A,DF,2024/25,29
+Alex Baena,2001,2579,2,0,2,7.1,Villarreal,La Liga,"MF,FW",2023/24,22,2595,7,0,7,6.3,69,Villarreal,La Liga,"MF,FW",2024/25,23
+Alex Iwobi,1996,2332,5,0,5,5.6,Fulham,Premier League,"FW,MF",2023/24,27,2981,9,0,9,4.7,68,Fulham,Premier League,"FW,MF",2024/25,28
+Alex Král,1998,1370,0,0,0,1.7,Union Berlin,Bundesliga,MF,2023/24,25,2714,0,0,0,1.5,21,Espanyol,La Liga,MF,2024/25,26
+Alex Sola,1999,1292,0,0,0,1.6,Alavés,La Liga,"FW,MF",2023/24,24,1029,0,0,0,1.0,15,Getafe,La Liga,"MF,FW",2024/25,25
+Alexander Isak,1999,2255,21,5,16,15.6,Newcastle Utd,Premier League,FW,2023/24,24,2756,23,4,19,17.2,95,Newcastle Utd,Premier League,FW,2024/25,25
+Alexander Sørloth,1995,2489,23,0,23,12.3,Villarreal,La Liga,FW,2023/24,28,1566,20,1,19,16.0,78,Atlético Madrid,La Liga,FW,2024/25,29
+Alexandre Lacazette,1991,2293,19,2,17,9.8,Lyon,Ligue 1,FW,2023/24,32,2051,15,5,10,11.7,53,Lyon,Ligue 1,FW,2024/25,33
+Alexis Mac Allister,1998,2599,5,1,4,2.9,Liverpool,Premier League,MF,2023/24,25,2599,5,0,5,2.8,38,Liverpool,Premier League,MF,2024/25,26
+Alexis Saelemaekers,1999,1887,4,0,4,2.6,Bologna,Serie A,"FW,MF",2023/24,24,1479,7,0,7,2.5,25,Roma,Serie A,"DF,FW",2024/25,25
+Alexsandro Ribeiro,1999,2220,0,0,0,2.0,Lille,Ligue 1,DF,2023/24,24,2700,1,0,1,1.6,21,Lille,Ligue 1,DF,2024/25,25
+Alfred Duncan,1993,1888,2,0,2,1.5,Fiorentina,Serie A,MF,2023/24,30,957,0,0,0,0.8,15,Venezia,Serie A,MF,2024/25,31
+Alphonso Davies,2000,2065,2,0,2,1.0,Bayern Munich,Bundesliga,DF,2023/24,23,1560,1,0,1,1.2,17,Bayern Munich,Bundesliga,DF,2024/25,24
+Amadou Haidara,1998,1526,2,0,2,1.1,RB Leipzig,Bundesliga,MF,2023/24,25,1320,0,0,0,1.4,18,RB Leipzig,Bundesliga,MF,2024/25,26
+Amadou Onana,2001,2091,2,0,2,2.0,Everton,Premier League,MF,2023/24,22,1617,3,0,3,2.1,17,Aston Villa,Premier League,MF,2024/25,23
+Amine Gouiri,2000,2067,7,0,7,7.3,Rennes,Ligue 1,"FW,MF",2023/24,23,2085,13,0,13,11.9,82,Marseille,Ligue 1,"FW,MF",2024/25,24
+Amir Richardson,2002,1352,3,0,3,1.6,Reims,Ligue 1,MF,2023/24,21,1024,1,0,1,0.9,11,Fiorentina,Serie A,MF,2024/25,22
+Amir Rrahmani,1994,2600,3,0,3,2.2,Napoli,Serie A,DF,2023/24,29,3406,1,0,1,2.9,28,Napoli,Serie A,DF,2024/25,30
+Anastasios Douvikas,1999,905,7,0,7,4.6,Celta Vigo,La Liga,FW,2023/24,24,1280,5,0,5,6.9,31,Celta Vigo,La Liga,FW,2024/25,25
+Ander Barrenetxea,2001,1427,4,0,4,3.5,Real Sociedad,La Liga,"FW,MF",2023/24,22,1263,1,0,1,1.6,25,Real Sociedad,La Liga,"MF,FW",2024/25,23
+Ander Guevara,1997,2932,1,0,1,0.7,Alavés,La Liga,MF,2023/24,26,1947,0,0,0,0.9,12,Alavés,La Liga,MF,2024/25,27
+Andoni Gorosabel,1996,2854,1,0,1,0.7,Alavés,La Liga,DF,2023/24,27,1485,0,0,0,0.3,2,Athletic Club,La Liga,DF,2024/25,28
+Andre-Frank Zambo Anguissa,1995,2786,0,0,0,3.3,Napoli,Serie A,MF,2023/24,28,2852,6,0,6,4.4,44,Napoli,Serie A,MF,2024/25,29
+Andrea Cambiaso,2000,2372,2,0,2,2.2,Juventus,Serie A,"DF,FW",2023/24,23,2221,2,0,2,0.7,17,Juventus,Serie A,"DF,FW",2024/25,24
+Andrea Carboni,2001,1487,1,0,1,1.2,Monza,Serie A,DF,2023/24,22,2191,0,0,0,0.3,8,Monza,Serie A,DF,2024/25,23
+Andrea Colpani,1999,2657,8,0,8,4.8,Monza,Serie A,"MF,FW",2023/24,24,1432,2,0,2,2.7,35,Fiorentina,Serie A,"FW,MF",2024/25,25
+Andrea Pinamonti,1999,3076,11,2,9,6.6,Sassuolo,Serie A,FW,2023/24,24,2850,10,0,10,7.0,78,Genoa,Serie A,FW,2024/25,25
+Andreas Hanche-Olsen,1997,992,1,0,1,0.7,Mainz 05,Bundesliga,DF,2023/24,26,1284,1,0,1,0.8,12,Mainz 05,Bundesliga,DF,2024/25,27
+Andreas Pereira,1996,2613,3,0,3,4.6,Fulham,Premier League,MF,2023/24,27,2013,2,0,2,3.0,38,Fulham,Premier League,MF,2024/25,28
+Andrej Kramarić,1991,2199,15,5,10,7.1,Hoffenheim,Bundesliga,"MF,FW",2023/24,32,2767,11,3,8,9.5,66,Hoffenheim,Bundesliga,"MF,FW",2024/25,33
+Andrew Robertson,1994,1693,3,0,3,1.9,Liverpool,Premier League,DF,2023/24,29,2482,0,0,0,1.2,15,Liverpool,Premier League,DF,2024/25,30
+András Schäfer,1999,1214,1,0,1,1.8,Union Berlin,Bundesliga,MF,2023/24,24,1534,1,0,1,0.6,12,Union Berlin,Bundesliga,MF,2024/25,25
+André Ayew,1989,1104,5,0,5,3.1,Le Havre,Ligue 1,FW,2023/24,34,1453,4,0,4,4.3,22,Le Havre,Ligue 1,FW,2024/25,35
+Andy Diouf,2003,1314,1,0,1,1.5,Lens,Ligue 1,MF,2023/24,20,2225,1,0,1,2.9,40,Lens,Ligue 1,MF,2024/25,21
+Angeliño,1997,1141,0,0,0,0.2,Roma,Serie A,DF,2023/24,26,3177,2,0,2,1.4,24,Roma,Serie A,DF,2024/25,27
+Angelo Fulgini,1996,1376,1,0,1,3.2,Lens,Ligue 1,MF,2023/24,27,1045,1,0,1,2.4,26,Lens,Ligue 1,"MF,FW",2024/25,28
+Angelo Stiller,2001,2778,1,0,1,1.7000000000000002,Stuttgart,Bundesliga,MF,2023/24,22,2741,1,0,1,1.8,21,Stuttgart,Bundesliga,MF,2024/25,23
+Ansgar Knauff,2002,2109,7,0,7,5.7,Eint Frankfurt,Bundesliga,"MF,DF",2023/24,21,1597,4,0,4,4.9,30,Eint Frankfurt,Bundesliga,"MF,DF",2024/25,22
+Ante Budimir,1991,2435,17,3,14,11.1,Osasuna,La Liga,FW,2023/24,32,2952,21,8,13,12.3,91,Osasuna,La Liga,FW,2024/25,33
+Anthony Caci,1997,2486,2,0,2,1.5,Mainz 05,Bundesliga,DF,2023/24,26,2684,1,0,1,3.1,32,Mainz 05,Bundesliga,DF,2024/25,27
+Anthony Elanga,2002,2433,5,0,5,6.6,Nott'ham Forest,Premier League,"FW,MF",2023/24,21,2501,6,0,6,4.5,44,Nott'ham Forest,Premier League,"FW,MF",2024/25,22
+Anthony Gordon,2001,2890,11,1,10,9.4,Newcastle Utd,Premier League,FW,2023/24,22,2434,6,1,5,6.5,57,Newcastle Utd,Premier League,"FW,MF",2024/25,23
+Anthony Jung,1991,2579,1,0,1,0.6,Werder Bremen,Bundesliga,DF,2023/24,32,1898,0,0,0,0.0,1,Werder Bremen,Bundesliga,DF,2024/25,33
+Anthony Losilla,1986,2576,1,0,1,2.3,Bochum,Bundesliga,MF,2023/24,37,1137,0,0,0,0.1,5,Bochum,Bundesliga,MF,2024/25,38
+Anthony Rouault,2001,1010,0,0,0,0.1,Stuttgart,Bundesliga,DF,2023/24,22,2184,1,0,1,1.0,12,Stuttgart,Bundesliga,DF,2024/25,23
+Antoine Griezmann,1991,2644,16,4,12,9.3,Atlético Madrid,La Liga,"FW,MF",2023/24,32,2469,8,1,7,5.9,48,Atlético Madrid,La Liga,"FW,MF",2024/25,33
+Antoine Makoumbou,1998,2702,1,0,1,0.7,Cagliari,Serie A,MF,2023/24,25,2150,0,0,0,0.3,7,Cagliari,Serie A,MF,2024/25,26
+Antoine Semenyo,2000,2105,8,0,8,4.6,Bournemouth,Premier League,FW,2023/24,23,3203,11,0,11,10.0,125,Bournemouth,Premier League,FW,2024/25,24
+Anton Stach,1998,2491,2,0,2,1.9,Hoffenheim,Bundesliga,MF,2023/24,25,2585,1,0,1,2.0,35,Hoffenheim,Bundesliga,"MF,DF",2024/25,26
+Antonee Robinson,1997,3265,0,0,0,0.7,Fulham,Premier League,DF,2023/24,26,3167,0,0,0,0.7,16,Fulham,Premier League,DF,2024/25,27
+Antonino Gallo,2000,2490,0,0,0,0.5,Lecce,Serie A,DF,2023/24,23,2609,0,0,0,0.3,9,Lecce,Serie A,DF,2024/25,24
+Antonio Blanco,2000,2426,0,0,0,0.8,Alavés,La Liga,MF,2023/24,23,2727,0,0,0,0.8,25,Alavés,La Liga,MF,2024/25,24
+Antonio Raillo,1991,2195,3,0,3,1.4,Mallorca,La Liga,DF,2023/24,32,3207,2,0,2,2.0,35,Mallorca,La Liga,DF,2024/25,33
+Antonio Rüdiger,1993,2709,1,0,1,1.5,Real Madrid,La Liga,DF,2023/24,30,2291,0,0,0,1.7,24,Real Madrid,La Liga,DF,2024/25,31
+Antonio Sanabria,1996,2133,5,2,3,7.7,Torino,Serie A,"FW,MF",2023/24,27,1318,2,0,2,2.1,18,Torino,Serie A,FW,2024/25,28
+Antonio Sánchez,1997,1452,3,0,3,2.5,Mallorca,La Liga,MF,2023/24,26,1395,0,0,0,1.1,17,Mallorca,La Liga,"MF,DF",2024/25,27
+Antony,2000,1324,1,0,1,3.4,Manchester Utd,Premier League,FW,2023/24,23,1503,5,0,5,3.9,49,Betis,La Liga,FW,2024/25,24
+Ardian Ismajli,1996,2045,0,0,0,0.3,Empoli,Serie A,DF,2023/24,27,2508,0,0,0,0.3,5,Empoli,Serie A,DF,2024/25,28
+Aridane Hernández,1989,1690,0,0,0,0.3,Rayo Vallecano,La Liga,DF,2023/24,34,1025,0,0,0,0.9,8,Rayo Vallecano,La Liga,DF,2024/25,35
+Armando Izzo,1992,1650,0,0,0,0.7,Monza,Serie A,DF,2023/24,31,2435,1,0,1,0.4,6,Monza,Serie A,DF,2024/25,32
+Arnau Martinez,2003,1241,0,0,0,0.2,Girona,La Liga,DF,2023/24,20,2624,2,0,2,1.2,19,Girona,La Liga,"DF,MF",2024/25,21
+Arnaud Kalimuendo,2002,2139,10,2,8,7.4,Rennes,Ligue 1,FW,2023/24,21,2578,17,5,12,8.9,68,Rennes,Ligue 1,"FW,MF",2024/25,22
+Arnaud Nordin,1998,1246,5,0,5,3.6,Montpellier,Ligue 1,"FW,MF",2023/24,25,1246,4,1,3,2.5,27,Montpellier,Ligue 1,FW,2024/25,26
+Arne Maier,1999,1003,2,0,2,1.5,Augsburg,Bundesliga,MF,2023/24,24,938,0,0,0,1.5,18,Augsburg,Bundesliga,MF,2024/25,25
+Aron Dønnum,1998,1595,0,0,0,1.0,Toulouse,Ligue 1,"FW,MF",2023/24,25,2689,2,0,2,2.1,31,Toulouse,Ligue 1,"DF,MF",2024/25,26
+Arouna Sangante,2002,2687,0,0,0,0.9,Le Havre,Ligue 1,DF,2023/24,21,1244,3,0,3,1.0,7,Le Havre,Ligue 1,DF,2024/25,22
+Artem Dovbyk,1997,2587,24,7,17,17.9,Girona,La Liga,FW,2023/24,26,2418,12,2,10,10.3,61,Roma,Serie A,FW,2024/25,27
+Arthur Atta,2003,924,1,0,1,0.6,Metz,Ligue 1,"MF,FW",2023/24,20,1251,0,0,0,1.3,26,Udinese,Serie A,"MF,FW",2024/25,21
+Arthur Melo,1996,1986,2,1,1,0.3,Fiorentina,Serie A,MF,2023/24,27,941,0,0,0,0.2,6,Girona,La Liga,MF,2024/25,28
+Arthur Theate,2000,2296,2,0,2,1.9,Rennes,Ligue 1,DF,2023/24,23,2704,0,0,0,2.4,36,Eint Frankfurt,Bundesliga,DF,2024/25,24
+Ashley Young,1985,2280,0,0,0,0.6,Everton,Premier League,"DF,MF",2023/24,38,1875,1,0,1,0.3,6,Everton,Premier League,DF,2024/25,39
+Assane Diao,2005,1048,2,0,2,2.5,Betis,La Liga,FW,2023/24,18,1529,9,0,9,4.8,35,Como,Serie A,"FW,MF",2024/25,19
+Atakan Karazor,1996,2623,0,0,0,1.0,Stuttgart,Bundesliga,MF,2023/24,27,2618,2,0,2,2.0,14,Stuttgart,Bundesliga,MF,2024/25,28
+Aurélien Tchouaméni,2000,1987,3,0,3,1.3,Real Madrid,La Liga,"MF,DF",2023/24,23,2689,0,0,0,1.7,19,Real Madrid,La Liga,"DF,MF",2024/25,24
+Aurélio Buta,1997,1744,1,0,1,0.5,Eint Frankfurt,Bundesliga,"DF,MF",2023/24,26,1970,0,0,0,0.3,8,Reims,Ligue 1,DF,2024/25,27
+Ayoze Pérez,1993,2294,9,0,9,7.4,Betis,La Liga,FW,2023/24,30,1970,19,0,19,12.7,75,Villarreal,La Liga,FW,2024/25,31
+Azor Matusiwa,1998,2179,1,0,1,1.0,Reims,Ligue 1,MF,2023/24,25,2078,1,0,1,1.2,11,Rennes,Ligue 1,MF,2024/25,26
+Aïssa Mandi,1991,1113,1,0,1,0.6,Villarreal,La Liga,DF,2023/24,32,1733,0,0,0,0.3,6,Lille,Ligue 1,DF,2024/25,33
+Bafodé Diakité,2001,1696,5,0,5,2.0,Lille,Ligue 1,DF,2023/24,22,2766,4,0,4,2.3,16,Lille,Ligue 1,DF,2024/25,23
+Baptiste Santamaria,1995,1926,0,0,0,1.9,Rennes,Ligue 1,MF,2023/24,28,1409,0,0,0,1.0,20,Nice,Ligue 1,MF,2024/25,29
+Becir Omeragic,2002,2312,0,0,0,0.5,Montpellier,Ligue 1,"DF,MF",2023/24,21,1799,0,0,0,0.3,7,Montpellier,Ligue 1,DF,2024/25,22
+Ben Davies,1993,1090,1,0,1,2.3,Tottenham,Premier League,DF,2023/24,30,1331,0,0,0,0.3,5,Tottenham,Premier League,DF,2024/25,31
+Ben White,1997,2988,4,0,4,1.2,Arsenal,Premier League,DF,2023/24,26,1198,0,0,0,0.5,9,Arsenal,Premier League,DF,2024/25,27
+Benedict Hollerbach,2001,1282,5,0,5,3.4,Union Berlin,Bundesliga,"FW,MF",2023/24,22,2540,9,0,9,7.0,76,Union Berlin,Bundesliga,"FW,MF",2024/25,23
+Benedikt Gimber,1997,2021,1,0,1,1.4,Heidenheim,Bundesliga,DF,2023/24,26,2671,0,0,0,0.7,14,Heidenheim,Bundesliga,DF,2024/25,27
+Benjamin André,1990,2570,4,0,4,2.6,Lille,Ligue 1,MF,2023/24,33,2692,0,0,0,1.4,16,Lille,Ligue 1,MF,2024/25,34
+Benjamin Henrichs,1997,2526,1,0,1,2.5,RB Leipzig,Bundesliga,DF,2023/24,26,935,0,0,0,0.4,11,RB Leipzig,Bundesliga,DF,2024/25,27
+Benjamin Pavard,1996,1672,0,0,0,0.7,Inter,Serie A,DF,2023/24,27,1584,0,0,0,0.5,8,Inter,Serie A,DF,2024/25,28
+Benjamin Šeško,2003,1526,14,0,14,7.7,RB Leipzig,Bundesliga,FW,2023/24,20,2380,13,2,11,8.4,66,RB Leipzig,Bundesliga,"FW,MF",2024/25,21
+Berat Djimsiti,1993,2832,0,0,0,0.8,Atalanta,Serie A,DF,2023/24,30,2640,1,0,1,2.7,20,Atalanta,Serie A,DF,2024/25,31
+Bernardo,1995,2924,1,0,1,1.9,Bochum,Bundesliga,DF,2023/24,28,1782,0,0,0,0.7,8,Bochum,Bundesliga,DF,2024/25,29
+Bernardo Silva,1994,2578,6,0,6,3.7,Manchester City,Premier League,"MF,FW",2023/24,29,2670,4,0,4,3.9,32,Manchester City,Premier League,"MF,FW",2024/25,30
+Beto,1998,1025,3,0,3,6.0,Everton,Premier League,FW,2023/24,25,1534,8,0,8,8.2,49,Everton,Premier League,FW,2024/25,26
+Beñat Prados,2001,1449,0,0,0,0.5,Athletic Club,La Liga,"MF,DF",2023/24,22,1715,1,0,1,1.0,16,Athletic Club,La Liga,MF,2024/25,23
+Beñat Turrientes,2002,1687,0,0,0,1.2,Real Sociedad,La Liga,MF,2023/24,21,942,0,0,0,0.6,7,Real Sociedad,La Liga,MF,2024/25,22
+Billy Gilmour,2001,2120,0,0,0,1.0,Brighton,Premier League,MF,2023/24,22,1275,0,0,0,0.6,10,Napoli,Serie A,MF,2024/25,23
+Borja Mayoral,1997,2153,15,4,11,8.7,Getafe,La Liga,FW,2023/24,26,1114,5,1,4,2.6,19,Getafe,La Liga,FW,2024/25,27
+Boubacar Kamara,1999,1652,0,0,0,0.1,Aston Villa,Premier League,MF,2023/24,24,1726,1,0,1,0.8,10,Aston Villa,Premier League,MF,2024/25,25
+Boubakary Soumaré,1999,2286,0,0,0,0.0,Sevilla,La Liga,MF,2023/24,24,2171,0,0,0,0.3,7,Leicester City,Premier League,MF,2024/25,25
+Boulaye Dia,1996,1143,4,1,3,3.1,Salernitana,Serie A,"FW,MF",2023/24,27,2177,9,0,9,7.1,39,Lazio,Serie A,"MF,FW",2024/25,28
+Bradley Barcola,2002,1640,4,0,4,4.6,Paris S-G,Ligue 1,"FW,MF",2023/24,21,2181,14,0,14,13.4,74,Paris S-G,Ligue 1,FW,2024/25,22
+Brahim Díaz,1999,1545,8,0,8,5.7,Real Madrid,La Liga,"FW,MF",2023/24,24,1385,4,0,4,5.3,28,Real Madrid,La Liga,"FW,MF",2024/25,25
+Brais Méndez,1997,2413,5,0,5,4.2,Real Sociedad,La Liga,"MF,FW",2023/24,26,1531,3,0,3,3.5,28,Real Sociedad,La Liga,MF,2024/25,27
+Brendan Chardonnet,1994,2970,1,0,1,1.5,Brest,Ligue 1,DF,2023/24,29,2416,1,0,1,0.8,14,Brest,Ligue 1,DF,2024/25,30
+Brennan Johnson,2001,2322,5,0,5,10.600000000000001,Tottenham,Premier League,FW,2023/24,22,2177,11,0,11,10.4,54,Tottenham,Premier League,FW,2024/25,23
+Bruno Fernandes,1994,3118,10,4,6,6.1,Manchester Utd,Premier League,"MF,FW",2023/24,29,3018,8,3,5,7.6,93,Manchester Utd,Premier League,MF,2024/25,30
+Bruno Guimarães,1997,3263,7,0,7,4.8,Newcastle Utd,Premier League,MF,2023/24,26,3271,5,0,5,4.3,45,Newcastle Utd,Premier League,MF,2024/25,27
+Bryan Cristante,1995,3289,3,0,3,4.0,Roma,Serie A,"MF,DF",2023/24,28,2045,4,0,4,2.1,30,Roma,Serie A,MF,2024/25,29
+Bryan Mbeumo,1999,1960,9,3,6,7.4,Brentford,Premier League,FW,2023/24,24,3414,20,5,15,7.5,79,Brentford,Premier League,FW,2024/25,25
+Bryan Zaragoza,2001,1821,6,1,5,3.5,Granada,La Liga,"MF,FW",2023/24,22,1836,1,0,1,2.7,42,Osasuna,La Liga,"FW,MF",2024/25,23
+Bukayo Saka,2001,2919,16,6,10,10.8,Arsenal,Premier League,FW,2023/24,22,1729,6,1,5,6.0,66,Arsenal,Premier League,"FW,MF",2024/25,23
+Caleb Okoli,2001,2914,0,0,0,0.6,Frosinone,Serie A,DF,2023/24,22,1125,1,0,1,0.6,4,Leicester City,Premier League,DF,2024/25,23
+Callum Hudson-Odoi,2000,1854,8,0,8,2.7,Nott'ham Forest,Premier League,"FW,MF",2023/24,23,2194,5,0,5,2.5,37,Nott'ham Forest,Premier League,"FW,MF",2024/25,24
+Calvin Bassey,1999,2303,1,0,1,0.3,Fulham,Premier League,DF,2023/24,24,3074,1,0,1,1.0,14,Fulham,Premier League,DF,2024/25,25
+Cameron Archer,2001,1838,4,0,4,5.5,Sheffield Utd,Premier League,"FW,MF",2023/24,22,1441,2,0,2,4.9,28,Southampton,Premier League,FW,2024/25,23
+Carl Starfelt,1995,2216,1,0,1,1.4,Celta Vigo,La Liga,DF,2023/24,28,2270,1,0,1,0.5,5,Celta Vigo,La Liga,DF,2024/25,29
+Carles Aleñá,1998,1020,1,0,1,1.2,Getafe,La Liga,MF,2023/24,25,1542,0,0,0,1.6,20,Alavés,La Liga,"MF,FW",2024/25,26
+Carlos Augusto,1999,1725,0,0,0,1.0,Inter,Serie A,DF,2023/24,24,1625,3,0,3,2.8,24,Inter,Serie A,DF,2024/25,25
+Carlos Baleba,2004,1386,0,0,0,0.8,Brighton,Premier League,MF,2023/24,19,2661,3,0,3,3.1,44,Brighton,Premier League,MF,2024/25,20
+Carlos Dominguez,2001,1584,0,0,0,0.3,Celta Vigo,La Liga,DF,2023/24,22,1181,0,0,0,0.2,3,Celta Vigo,La Liga,DF,2024/25,23
+Carlos Soler,1997,1090,2,0,2,1.5,Paris S-G,Ligue 1,"MF,DF",2023/24,26,1409,1,0,1,1.8,25,West Ham,Premier League,"MF,FW",2024/25,27
+Carlos Vicente,1999,1114,2,0,2,2.3,Alavés,La Liga,FW,2023/24,24,3092,5,1,4,2.7,35,Alavés,La Liga,"FW,MF",2024/25,25
+Carmona,2002,1313,1,0,1,0.8,Getafe,La Liga,"DF,MF",2023/24,21,2942,0,0,0,0.5,19,Sevilla,La Liga,DF,2024/25,22
+Casemiro,1992,1982,1,0,1,3.5,Manchester Utd,Premier League,"MF,DF",2023/24,31,1494,1,0,1,1.9,32,Manchester Utd,Premier League,MF,2024/25,32
+Castello Lukeba,2002,2191,1,0,1,0.8,RB Leipzig,Bundesliga,DF,2023/24,21,1577,0,0,0,0.4,4,RB Leipzig,Bundesliga,DF,2024/25,22
+Catena,1994,2534,1,0,1,1.3,Osasuna,La Liga,DF,2023/24,29,3074,1,0,1,2.2,20,Osasuna,La Liga,DF,2024/25,30
+Cedric Zesiger,1998,1634,0,0,0,1.3,Wolfsburg,Bundesliga,DF,2023/24,25,1743,0,0,0,1.3,12,Augsburg,Bundesliga,DF,2024/25,26
+Charalambos Lykogiannis,1993,904,2,0,2,1.3,Bologna,Serie A,DF,2023/24,30,1048,0,0,0,0.2,6,Bologna,Serie A,DF,2024/25,31
+Charles De Ketelaere,2001,2026,10,1,9,6.3,Atalanta,Serie A,"FW,MF",2023/24,22,2070,7,0,7,7.3,48,Atalanta,Serie A,"MF,FW",2024/25,23
+Chris Führich,1998,2567,8,0,8,5.8,Stuttgart,Bundesliga,"FW,MF",2023/24,25,1981,2,0,2,2.9,36,Stuttgart,Bundesliga,"MF,FW",2024/25,26
+Chris Richards,2000,2094,1,0,1,0.6,Crystal Palace,Premier League,"DF,MF",2023/24,23,1922,1,0,1,1.4,12,Crystal Palace,Premier League,DF,2024/25,24
+Chris Wood,1991,1812,14,0,14,11.9,Nott'ham Forest,Premier League,FW,2023/24,32,2959,20,3,17,11.0,65,Nott'ham Forest,Premier League,FW,2024/25,33
+Chrislain Matsima,2002,1478,1,0,1,0.30000000000000004,Clermont Foot,Ligue 1,DF,2023/24,21,2551,1,0,1,1.8,14,Augsburg,Bundesliga,DF,2024/25,22
+Christian Eriksen,1992,1141,1,0,1,1.0,Manchester Utd,Premier League,MF,2023/24,31,1061,1,1,0,0.6,14,Manchester Utd,Premier League,MF,2024/25,32
+Christian Günter,1993,1060,1,0,1,0.5,Freiburg,Bundesliga,DF,2023/24,30,2314,2,0,2,0.6,21,Freiburg,Bundesliga,DF,2024/25,31
+Christian Kouamé,1997,1089,2,0,2,1.9,Fiorentina,Serie A,FW,2023/24,26,1129,1,0,1,3.8000000000000003,27,Fiorentina,Serie A,"FW,MF",2024/25,27
+Christian Mawissa,2005,1118,2,0,2,1.0,Toulouse,Ligue 1,DF,2023/24,18,1501,0,0,0,0.1,1,Monaco,Ligue 1,DF,2024/25,19
+Christian Nørgaard,1994,2505,2,0,2,3.5,Brentford,Premier League,MF,2023/24,29,2819,5,0,5,4.3,39,Brentford,Premier League,MF,2024/25,30
+Christian Pulisic,1998,2602,12,0,12,8.0,Milan,Serie A,"FW,MF",2023/24,25,2478,11,3,8,8.9,53,Milan,Serie A,"FW,MF",2024/25,26
+Christoph Baumgartner,1999,1158,5,0,5,3.7,RB Leipzig,Bundesliga,"MF,FW",2023/24,24,1610,2,0,2,4.5,39,RB Leipzig,Bundesliga,MF,2024/25,25
+Christopher Operi,1997,2445,3,0,3,1.2,Le Havre,Ligue 1,DF,2023/24,26,1169,0,0,0,0.3,7,Le Havre,Ligue 1,"DF,FW",2024/25,27
+Christopher Trimmel,1987,1646,0,0,0,0.5,Union Berlin,Bundesliga,DF,2023/24,36,1740,0,0,0,0.2,9,Union Berlin,Bundesliga,"DF,MF",2024/25,37
+Christopher Wooh,2001,1388,1,0,1,1.3,Rennes,Ligue 1,DF,2023/24,22,1456,0,0,0,1.3,10,Rennes,Ligue 1,DF,2024/25,23
+Clinton Mata,1992,2220,0,0,0,0.6,Lyon,Ligue 1,DF,2023/24,31,2370,0,0,0,0.2,5,Lyon,Ligue 1,DF,2024/25,32
+Clément Lenglet,1995,1153,0,0,0,0.9,Aston Villa,Premier League,DF,2023/24,28,1972,2,0,2,2.4,10,Atlético Madrid,La Liga,DF,2024/25,29
+Cody Gakpo,1999,1649,8,0,8,9.0,Liverpool,Premier League,"FW,MF",2023/24,24,1935,10,0,10,7.1,57,Liverpool,Premier League,FW,2024/25,25
+Cole Palmer,2002,2618,22,9,13,11.1,Chelsea,Premier League,"FW,MF",2023/24,21,3191,15,4,11,13.3,121,Chelsea,Premier League,"MF,FW",2024/25,22
+Conor Gallagher,2000,3128,5,0,5,4.2,Chelsea,Premier League,MF,2023/24,23,1633,3,0,3,2.8,22,Atlético Madrid,La Liga,MF,2024/25,24
+Copete,1999,1333,1,0,1,0.5,Mallorca,La Liga,DF,2023/24,24,1528,0,0,0,0.5,6,Mallorca,La Liga,DF,2024/25,25
+Corentin Tolisso,1994,1741,2,1,1,2.4,Lyon,Ligue 1,MF,2023/24,29,2329,7,0,7,5.3,51,Lyon,Ligue 1,MF,2024/25,30
+Craig Dawson,1990,2209,1,0,1,1.5,Wolves,Premier League,DF,2023/24,33,971,0,0,0,0.5,5,Wolves,Premier League,DF,2024/25,34
+Cristhian Mosquera,2004,3075,0,0,0,0.7,Valencia,La Liga,DF,2023/24,19,3319,1,0,1,0.4,5,Valencia,La Liga,DF,2024/25,20
+Cristian Cásseres Jr.,2000,1946,1,0,1,1.1,Toulouse,Ligue 1,MF,2023/24,23,2696,1,0,1,1.0,17,Toulouse,Ligue 1,MF,2024/25,24
+Cristian Romero,1998,2790,5,0,5,3.5,Tottenham,Premier League,DF,2023/24,25,1416,1,0,1,1.6,16,Tottenham,Premier League,DF,2024/25,26
+Cristiano Biraghi,1992,2356,2,0,2,0.8,Fiorentina,Serie A,DF,2023/24,31,1591,1,0,1,0.7,15,Torino,Serie A,DF,2024/25,32
+Curtis Jones,2001,1167,1,0,1,2.6,Liverpool,Premier League,MF,2023/24,22,1712,3,0,3,4.3,34,Liverpool,Premier League,"MF,DF",2024/25,23
+Cyle Larin,1995,1823,3,0,3,9.0,Mallorca,La Liga,FW,2023/24,28,1764,7,1,6,6.1,38,Mallorca,La Liga,FW,2024/25,29
+Daichi Kamada,1996,1544,2,0,2,1.8,Lazio,Serie A,MF,2023/24,27,1564,0,0,0,1.1,20,Crystal Palace,Premier League,MF,2024/25,28
+Daley Blind,1990,2972,1,0,1,1.7,Girona,La Liga,DF,2023/24,33,2780,0,0,0,0.5,10,Girona,La Liga,DF,2024/25,34
+Dan Burn,1992,2726,2,0,2,3.1,Newcastle Utd,Premier League,DF,2023/24,31,3330,1,0,1,2.0,23,Newcastle Utd,Premier League,DF,2024/25,32
+Dan Ndoye,2000,1771,1,0,1,4.9,Bologna,Serie A,"FW,MF",2023/24,23,2143,8,2,6,5.4,50,Bologna,Serie A,FW,2024/25,24
+Dango Ouattara,2002,1229,1,0,1,2.6,Bournemouth,Premier League,"FW,DF",2023/24,21,2005,7,0,7,8.4,62,Bournemouth,Premier League,FW,2024/25,22
+Dani Olmo,1998,1449,4,0,4,3.3,RB Leipzig,Bundesliga,MF,2023/24,25,1212,10,2,8,4.9,40,Barcelona,La Liga,"MF,FW",2024/25,26
+Dani Rodríguez,1988,2615,2,0,2,1.4,Mallorca,La Liga,MF,2023/24,35,2162,4,0,4,2.8,31,Mallorca,La Liga,"MF,FW",2024/25,36
+Daniel Muñoz,1996,1439,0,0,0,1.2,Crystal Palace,Premier League,"DF,MF",2023/24,27,3228,4,0,4,4.9,37,Crystal Palace,Premier League,DF,2024/25,28
+Daniel Parejo,1989,2580,3,3,0,0.6,Villarreal,La Liga,MF,2023/24,34,2273,3,1,2,0.8,12,Villarreal,La Liga,MF,2024/25,35
+Daniel Vivian,1999,2878,0,0,0,0.6,Athletic Club,La Liga,DF,2023/24,24,2608,4,0,4,1.9,18,Athletic Club,La Liga,DF,2024/25,25
+Danilho Doekhi,1998,2160,2,0,2,1.2,Union Berlin,Bundesliga,DF,2023/24,25,3060,1,0,1,2.6,32,Union Berlin,Bundesliga,DF,2024/25,26
+Danilo Cataldi,1994,1361,1,0,1,0.4,Lazio,Serie A,MF,2023/24,29,1712,3,0,3,1.1,13,Fiorentina,Serie A,MF,2024/25,30
+Danilo D'Ambrosio,1988,1536,0,0,0,0.7,Monza,Serie A,DF,2023/24,35,1095,0,0,0,0.5,9,Monza,Serie A,DF,2024/25,36
+Danny Welbeck,1990,1693,5,0,5,5.3,Brighton,Premier League,"FW,MF",2023/24,33,2115,10,1,9,8.8,59,Brighton,Premier League,FW,2024/25,34
+Dante,1983,2843,1,0,1,0.9,Nice,Ligue 1,DF,2023/24,40,1964,0,0,0,0.5,9,Nice,Ligue 1,DF,2024/25,41
+Dany Mota,1998,2049,4,0,4,3.6,Monza,Serie A,"FW,MF",2023/24,25,2104,5,0,5,5.1,42,Monza,Serie A,"FW,MF",2024/25,26
+Dara O'Shea,1999,2892,3,0,3,0.7,Burnley,Premier League,DF,2023/24,24,3122,0,0,0,1.3,22,Ipswich Town,Premier League,DF,2024/25,25
+Darko Lazović,1990,1928,3,1,2,2.0,Hellas Verona,Serie A,"FW,MF",2023/24,33,1459,2,1,1,1.7,19,Hellas Verona,Serie A,"DF,MF",2024/25,34
+Darwin Núñez,1999,2047,11,0,11,15.5,Liverpool,Premier League,FW,2023/24,24,1133,5,0,5,5.8,34,Liverpool,Premier League,FW,2024/25,25
+David López,1989,1965,3,0,3,1.9,Girona,La Liga,DF,2023/24,34,2429,1,0,1,0.9,12,Girona,La Liga,DF,2024/25,35
+David Raum,1998,2739,2,0,2,0.8,RB Leipzig,Bundesliga,DF,2023/24,25,1783,1,0,1,0.5,9,RB Leipzig,Bundesliga,DF,2024/25,26
+Davide Calabria,1996,2185,1,0,1,1.3,Milan,Serie A,DF,2023/24,27,948,0,0,0,0.4,5,Bologna,Serie A,DF,2024/25,28
+Davide Frattesi,1999,955,6,0,6,7.1,Inter,Serie A,MF,2023/24,24,1158,5,0,5,4.0,26,Inter,Serie A,MF,2024/25,25
+Davide Zappacosta,1992,1867,2,0,2,2.2,Atalanta,Serie A,DF,2023/24,31,2067,4,0,4,2.2,39,Atalanta,Serie A,DF,2024/25,32
+Dayot Upamecano,1998,1762,1,0,1,1.7,Bayern Munich,Bundesliga,DF,2023/24,25,1759,2,0,2,1.2,13,Bayern Munich,Bundesliga,DF,2024/25,26
+Declan Rice,1999,3225,7,0,7,3.3,Arsenal,Premier League,MF,2023/24,24,2825,4,0,4,3.5,48,Arsenal,Premier League,MF,2024/25,25
+Deiver Machado,1993,1124,4,0,4,1.7,Lens,Ligue 1,DF,2023/24,30,1805,1,0,1,2.3,23,Lens,Ligue 1,"DF,MF",2024/25,31
+Dejan Kulusevski,2000,2762,8,0,8,4.7,Tottenham,Premier League,"FW,MF",2023/24,23,2389,7,0,7,4.2,47,Tottenham,Premier League,"MF,FW",2024/25,24
+Denis Zakaria,1996,2137,4,0,4,1.4,Monaco,Ligue 1,"MF,DF",2023/24,27,2144,6,2,4,3.6,29,Monaco,Ligue 1,MF,2024/25,28
+Deniz Undav,1996,2089,18,0,18,14.3,Stuttgart,Bundesliga,"FW,MF",2023/24,27,1726,9,0,9,11.7,75,Stuttgart,Bundesliga,"FW,MF",2024/25,28
+Denzel Dumfries,1996,1639,4,0,4,2.3,Inter,Serie A,DF,2023/24,27,1865,7,0,7,5.4,36,Inter,Serie A,"DF,FW",2024/25,28
+Destiny Udogie,2002,2391,2,0,2,2.4,Tottenham,Premier League,DF,2023/24,21,1924,0,0,0,0.3,5,Tottenham,Premier League,DF,2024/25,22
+Diego Coppola,2003,1634,2,0,2,1.2,Hellas Verona,Serie A,DF,2023/24,20,2927,2,0,2,0.7,10,Hellas Verona,Serie A,DF,2024/25,21
+Diego Llorente,1993,2170,1,0,1,0.3,Roma,Serie A,DF,2023/24,30,2519,2,0,2,1.5,11,Betis,La Liga,DF,2024/25,31
+Diego López,2002,2656,3,0,3,3.7,Valencia,La Liga,"MF,FW",2023/24,21,2737,8,0,8,6.6,44,Valencia,La Liga,"MF,FW",2024/25,22
+Diego Rico,1993,2535,0,0,0,0.3,Getafe,La Liga,DF,2023/24,30,2819,0,0,0,0.4,16,Getafe,La Liga,DF,2024/25,31
+Dilane Bakwa,2002,2177,3,0,3,3.2,Strasbourg,Ligue 1,"FW,MF",2023/24,21,2497,6,0,6,4.7,52,Strasbourg,Ligue 1,"MF,DF",2024/25,22
+Dimitri Foulquier,1993,1842,0,0,0,0.6,Valencia,La Liga,"DF,MF",2023/24,30,2299,0,0,0,0.4,13,Valencia,La Liga,DF,2024/25,31
+Diogo Dalot,1999,3174,2,0,2,1.7,Manchester Utd,Premier League,DF,2023/24,24,2814,0,0,0,2.0,25,Manchester Utd,Premier League,DF,2024/25,25
+Diogo Jota,1996,1145,10,0,10,5.3,Liverpool,Premier League,FW,2023/24,27,1196,6,0,6,7.9,51,Liverpool,Premier League,FW,2024/25,28
+Diogo Leite,1999,2702,0,0,0,0.8,Union Berlin,Bundesliga,DF,2023/24,24,2546,1,0,1,1.4,18,Union Berlin,Bundesliga,DF,2024/25,25
+Djené,1991,2484,0,0,0,0.1,Getafe,La Liga,"DF,MF",2023/24,32,2548,0,0,0,0.3,6,Getafe,La Liga,"DF,MF",2024/25,33
+Djibril Sow,1997,1460,1,0,1,1.5,Sevilla,La Liga,MF,2023/24,26,2062,2,0,2,2.4,22,Sevilla,La Liga,MF,2024/25,27
+Dodi Lukebakio,1997,1125,5,0,5,5.6,Sevilla,La Liga,"FW,MF",2023/24,26,3092,11,1,10,9.3,93,Sevilla,La Liga,FW,2024/25,27
+Domagoj Bradarić,1999,2749,0,0,0,0.8,Salernitana,Serie A,DF,2023/24,24,1933,1,0,1,0.8,9,Hellas Verona,Serie A,DF,2024/25,25
+Domingos André Ribeiro Almeida,2000,965,2,0,2,0.6,Valencia,La Liga,"FW,MF",2023/24,23,1977,0,0,0,1.2,18,Valencia,La Liga,"MF,FW",2024/25,24
+Domingos Duarte,1995,907,0,0,0,0.3,Getafe,La Liga,DF,2023/24,28,1859,1,0,1,0.2,3,Getafe,La Liga,DF,2024/25,29
+Dominic Calvert-Lewin,1997,2171,7,2,5,11.4,Everton,Premier League,FW,2023/24,26,1609,3,0,3,6.7,50,Everton,Premier League,FW,2024/25,27
+Dominic Solanke,1997,3325,19,2,17,17.2,Bournemouth,Premier League,FW,2023/24,26,2201,9,1,8,10.1,59,Tottenham,Premier League,FW,2024/25,27
+Dominik Kohr,1994,2184,1,0,1,1.6,Mainz 05,Bundesliga,"DF,MF",2023/24,29,2295,2,0,2,1.6,13,Mainz 05,Bundesliga,"DF,MF",2024/25,30
+Dominik Szoboszlai,2000,2104,3,0,3,3.7,Liverpool,Premier League,MF,2023/24,23,2491,6,0,6,7.3,67,Liverpool,Premier League,MF,2024/25,24
+Donyell Malen,1999,1781,13,0,13,9.5,Dortmund,Bundesliga,"FW,MF",2023/24,24,919,6,0,6,5.1,34,Dortmund,Bundesliga,"FW,MF",2024/25,25
+Douglas,1997,1772,0,0,0,1.2,Nantes,Ligue 1,MF,2023/24,26,2307,4,0,4,3.4,36,Nantes,Ligue 1,MF,2024/25,27
+Duje Ćaleta-Car,1996,1993,0,0,0,0.5,Lyon,Ligue 1,DF,2023/24,27,1584,1,0,1,2.1,11,Lyon,Ligue 1,DF,2024/25,28
+Dušan Vlahović,2000,2307,16,2,14,13.3,Juventus,Serie A,FW,2023/24,23,1784,10,4,6,9.2,73,Juventus,Serie A,FW,2024/25,24
+Dwight McNeil,1999,2892,3,0,3,3.4,Everton,Premier League,"MF,FW",2023/24,24,1371,4,0,4,1.1,25,Everton,Premier League,"MF,FW",2024/25,25
+Désiré Doué,2005,1626,4,0,4,2.4,Rennes,Ligue 1,"MF,FW",2023/24,18,1730,6,0,6,5.1,55,Paris S-G,Ligue 1,"FW,MF",2024/25,19
+Eberechi Eze,1998,2055,11,1,10,8.3,Crystal Palace,Premier League,"MF,FW",2023/24,25,2588,8,1,7,8.9,100,Crystal Palace,Premier League,"MF,FW",2024/25,26
+Eddie Nketiah,1999,1082,5,0,5,4.5,Arsenal,Premier League,FW,2023/24,24,1034,3,0,3,5.8,43,Crystal Palace,Premier League,"FW,MF",2024/25,25
+Edimilson Fernandes,1996,1290,0,0,0,0.5,Mainz 05,Bundesliga,DF,2023/24,27,1105,0,0,0,0.4,10,Brest,Ligue 1,"MF,DF",2024/25,28
+Edmond Tapsoba,1999,2087,0,0,0,1.0,Leverkusen,Bundesliga,DF,2023/24,24,2507,0,0,0,1.1,21,Leverkusen,Bundesliga,DF,2024/25,25
+Edoardo Goldaniga,1993,1011,0,0,0,0.5,Cagliari,Serie A,DF,2023/24,30,2532,1,0,1,2.5,12,Como,Serie A,DF,2024/25,31
+Edon Zhegrova,1999,2288,6,0,6,6.2,Lille,Ligue 1,FW,2023/24,24,978,4,0,4,2.3,23,Lille,Ligue 1,"FW,MF",2024/25,25
+Edson Álvarez,1997,2377,1,0,1,1.3,West Ham,Premier League,MF,2023/24,26,1772,0,0,0,0.4,12,West Ham,Premier League,MF,2024/25,27
+Eduardo Camavinga,2002,1817,0,0,0,0.9,Real Madrid,La Liga,"MF,DF",2023/24,21,1102,1,0,1,0.4,8,Real Madrid,La Liga,"MF,DF",2024/25,22
+Eldor Shomurodov,1995,936,3,0,3,3.5,Cagliari,Serie A,"FW,MF",2023/24,28,1097,4,0,4,4.7,29,Roma,Serie A,"FW,MF",2024/25,29
+Elliot Anderson,2002,1027,0,0,0,1.5,Newcastle Utd,Premier League,"MF,FW",2023/24,21,2728,2,0,2,2.1,40,Nott'ham Forest,Premier League,MF,2024/25,22
+Ellyes Skhiri,1995,2168,2,0,2,2.3,Eint Frankfurt,Bundesliga,MF,2023/24,28,2231,1,0,1,1.4,13,Eint Frankfurt,Bundesliga,MF,2024/25,29
+Elvis Rexhbeçaj,1997,1985,2,1,1,1.0,Augsburg,Bundesliga,MF,2023/24,26,1785,1,0,1,1.4,29,Augsburg,Bundesliga,MF,2024/25,27
+Emanuel Emegha,2003,2078,8,0,8,10.0,Strasbourg,Ligue 1,FW,2023/24,20,2293,14,0,14,17.0,61,Strasbourg,Ligue 1,FW,2024/25,21
+Emanuele Valeri,1998,1178,0,0,0,0.9,Frosinone,Serie A,DF,2023/24,25,2873,2,1,1,1.0,26,Parma,Serie A,DF,2024/25,26
+Emerson,1999,1161,1,0,1,0.2,Tottenham,Premier League,DF,2023/24,24,1377,0,0,0,0.4,10,Milan,Serie A,DF,2024/25,25
+Emerson Palmieri,1994,3137,1,0,1,1.5,West Ham,Premier League,DF,2023/24,29,2113,2,0,2,2.0,16,West Ham,Premier League,DF,2024/25,30
+Emil Holm,2000,947,1,0,1,2.7,Atalanta,Serie A,DF,2023/24,23,1137,1,0,1,0.6,10,Bologna,Serie A,DF,2024/25,24
+Emmanuel Agbadou,1997,2596,1,0,1,2.4,Reims,Ligue 1,DF,2023/24,26,2670,1,0,1,1.3,22,Wolves,Premier League,DF,2024/25,27
+Emmanuel Gyasi,1994,1879,1,0,1,3.5,Empoli,Serie A,"DF,FW",2023/24,29,3217,2,0,2,3.9,22,Empoli,Serie A,"DF,FW",2024/25,30
+Emre Can,1994,1953,2,2,0,0.6,Dortmund,Bundesliga,"MF,DF",2023/24,29,2105,3,2,1,0.4,7,Dortmund,Bundesliga,"DF,MF",2024/25,30
+Enzo Barrenechea,2001,2811,0,0,0,0.6,Frosinone,Serie A,MF,2023/24,22,2191,1,0,1,1.3,16,Valencia,La Liga,MF,2024/25,23
+Enzo Fernández,2001,2209,3,1,2,4.6,Chelsea,Premier League,MF,2023/24,22,2947,6,0,6,6.1,53,Chelsea,Premier League,MF,2024/25,23
+Enzo Millot,2002,2241,5,1,4,4.5,Stuttgart,Bundesliga,"MF,FW",2023/24,21,1843,6,0,6,6.7,43,Stuttgart,Bundesliga,"MF,FW",2024/25,22
+Enzo Tchato,2002,1125,0,0,0,0.3,Montpellier,Ligue 1,DF,2023/24,21,1899,0,0,0,0.1,4,Montpellier,Ligue 1,DF,2024/25,22
+Eray Cömert,1998,1995,2,0,2,0.7,Nantes,Ligue 1,DF,2023/24,25,1779,0,0,0,0.9,9,Valladolid,La Liga,"DF,MF",2024/25,26
+Eren Dinkçi,2001,2650,10,0,10,4.3,Heidenheim,Bundesliga,"FW,MF",2023/24,22,1196,0,0,0,1.1,14,Freiburg,Bundesliga,"MF,FW",2024/25,23
+Erhan Mašović,1998,2219,0,0,0,1.1,Bochum,Bundesliga,"DF,MF",2023/24,25,910,1,0,1,0.6,7,Bochum,Bundesliga,DF,2024/25,26
+Eric Dier,1994,1367,0,0,0,0.7,Bayern Munich,Bundesliga,DF,2023/24,29,1463,2,0,2,1.1,9,Bayern Munich,Bundesliga,DF,2024/25,30
+Eric García,2001,2694,5,0,5,2.8,Girona,La Liga,DF,2023/24,22,1566,2,0,2,2.3,14,Barcelona,La Liga,"DF,MF",2024/25,23
+Erling Haaland,2000,2552,27,7,20,22.9,Manchester City,Premier League,FW,2023/24,23,2736,22,3,19,18.8,104,Manchester City,Premier League,FW,2024/25,24
+Ermedin Demirović,1998,2873,15,3,12,10.3,Augsburg,Bundesliga,"FW,MF",2023/24,25,1855,15,0,15,12.4,64,Stuttgart,Bundesliga,FW,2024/25,26
+Ernest Nuamah,2003,1838,3,0,3,4.0,Lyon,Ligue 1,"FW,MF",2023/24,20,1052,3,0,3,2.2,28,Lyon,Ligue 1,"FW,MF",2024/25,21
+Ethan Pinnock,1993,2521,2,0,2,2.0,Brentford,Premier League,DF,2023/24,30,1913,2,0,2,1.1,10,Brentford,Premier League,DF,2024/25,31
+Etienne Youte Kinkoue,2002,1941,0,0,0,0.4,Le Havre,Ligue 1,DF,2023/24,21,2320,0,0,0,1.3,14,Le Havre,Ligue 1,DF,2024/25,22
+Evann Guessand,2001,1553,6,2,4,6.8,Nice,Ligue 1,FW,2023/24,22,2565,12,0,12,9.2,63,Nice,Ligue 1,"FW,MF",2024/25,23
+Exequiel Palacios,1998,1831,4,2,2,1.8,Leverkusen,Bundesliga,MF,2023/24,25,1155,1,0,1,1.5,13,Leverkusen,Bundesliga,MF,2024/25,26
+Ezri Konsa,1997,3069,1,0,1,2.5,Aston Villa,Premier League,DF,2023/24,26,2936,2,0,2,1.3,11,Aston Villa,Premier League,DF,2024/25,27
+Fabian Schär,1991,3054,4,0,4,2.5,Newcastle Utd,Premier League,DF,2023/24,32,2934,4,0,4,3.7,40,Newcastle Utd,Premier League,DF,2024/25,33
+Fabiano Parisi,2000,1454,0,0,0,0.9,Fiorentina,Serie A,DF,2023/24,23,1049,2,0,2,0.5,8,Fiorentina,Serie A,"DF,MF",2024/25,24
+Fabio Miretti,2003,1103,1,0,1,1.2,Juventus,Serie A,MF,2023/24,20,1677,3,0,3,3.1,24,Genoa,Serie A,"MF,FW",2024/25,21
+Fabián Ruiz Peña,1996,1197,1,0,1,2.0,Paris S-G,Ligue 1,MF,2023/24,27,1923,4,0,4,4.3,43,Paris S-G,Ligue 1,MF,2024/25,28
+Facundo Buonanotte,2004,1364,3,0,3,2.4,Brighton,Premier League,"FW,MF",2023/24,19,1523,5,0,5,3.9,36,Leicester City,Premier League,"FW,MF",2024/25,20
+Facundo Medina,1999,2714,1,0,1,1.1,Lens,Ligue 1,DF,2023/24,24,2543,0,0,0,1.8,27,Lens,Ligue 1,DF,2024/25,25
+Falaye Sacko,1995,1382,0,0,0,0.0,Montpellier,Ligue 1,DF,2023/24,28,1233,0,0,0,0.0,0,Montpellier,Ligue 1,DF,2024/25,29
+Fali Candé,1998,1849,0,0,0,0.8,Metz,Ligue 1,DF,2023/24,25,1530,1,0,1,1.1,5,Venezia,Serie A,DF,2024/25,26
+Fares Chaïbi,2002,1970,2,0,2,3.1,Eint Frankfurt,Bundesliga,"MF,FW",2023/24,21,1013,1,0,1,2.6,25,Eint Frankfurt,Bundesliga,"MF,FW",2024/25,22
+Federico Baschirotto,1996,3294,0,0,0,1.5,Lecce,Serie A,DF,2023/24,27,3420,2,0,2,1.2,22,Lecce,Serie A,DF,2024/25,28
+Federico Dimarco,1997,2077,5,0,5,2.7,Inter,Serie A,DF,2023/24,26,2140,4,0,4,3.3,55,Inter,Serie A,"DF,FW",2024/25,27
+Federico Gatti,1998,2637,4,0,4,5.5,Juventus,Serie A,DF,2023/24,25,2195,1,0,1,2.5,25,Juventus,Serie A,DF,2024/25,26
+Federico Valverde,1998,2904,2,0,2,3.5,Real Madrid,La Liga,MF,2023/24,25,3032,6,0,6,2.7,57,Real Madrid,La Liga,"MF,DF",2024/25,26
+Felix Agu,1999,1614,0,0,0,0.9,Werder Bremen,Bundesliga,"DF,MF",2023/24,24,1751,3,0,3,1.4,9,Werder Bremen,Bundesliga,DF,2024/25,25
+Felix Nmecha,2000,1021,1,0,1,1.7,Dortmund,Bundesliga,MF,2023/24,23,1509,4,0,4,1.3,18,Dortmund,Bundesliga,MF,2024/25,24
+Felix Passlack,1998,960,2,0,2,0.9,Bochum,Bundesliga,DF,2023/24,25,2334,1,0,1,1.3,26,Bochum,Bundesliga,"DF,MF",2024/25,26
+Ferland Mendy,1995,1720,0,0,0,0.2,Real Madrid,La Liga,DF,2023/24,28,1005,0,0,0,0.0,0,Real Madrid,La Liga,DF,2024/25,29
+Fermin López,2003,1446,8,0,8,7.5,Barcelona,La Liga,"MF,FW",2023/24,20,1252,6,0,6,5.6,41,Barcelona,La Liga,"MF,FW",2024/25,21
+Ferrán Torres,2000,1211,7,0,7,5.5,Barcelona,La Liga,FW,2023/24,23,1106,10,0,10,8.0,48,Barcelona,La Liga,"FW,MF",2024/25,24
+Fikayo Tomori,1997,2121,4,0,4,3.7,Milan,Serie A,DF,2023/24,26,1593,0,0,0,0.1,2,Milan,Serie A,DF,2024/25,27
+Florian Grillitsch,1995,2295,1,0,1,1.2,Hoffenheim,Bundesliga,"DF,MF",2023/24,28,1224,0,0,0,0.30000000000000004,9,Valladolid,La Liga,MF,2024/25,29
+Florian Lejeune,1991,3327,3,0,3,3.3,Rayo Vallecano,La Liga,DF,2023/24,32,3325,2,0,2,3.6,58,Rayo Vallecano,La Liga,DF,2024/25,33
+Florian Sotoca,1990,2598,7,4,3,5.9,Lens,Ligue 1,"MF,FW",2023/24,33,1794,1,0,1,4.6,47,Lens,Ligue 1,"FW,MF",2024/25,34
+Florian Thauvin,1993,1710,5,1,4,3.9,Udinese,Serie A,FW,2023/24,30,1956,8,1,7,5.7,51,Udinese,Serie A,"FW,MF",2024/25,31
+Florian Wirtz,2003,2372,11,1,10,8.2,Leverkusen,Bundesliga,MF,2023/24,20,2351,10,2,8,6.1,74,Leverkusen,Bundesliga,"MF,FW",2024/25,21
+Fran Beltrán,1999,2428,0,0,0,0.7,Celta Vigo,La Liga,MF,2023/24,24,2421,2,0,2,1.0,23,Celta Vigo,La Liga,MF,2024/25,25
+Fran Garcia,1999,1398,1,0,1,0.5,Real Madrid,La Liga,DF,2023/24,24,2171,0,0,0,0.9,14,Real Madrid,La Liga,DF,2024/25,25
+Francesco Acerbi,1988,2388,3,0,3,1.6,Inter,Serie A,DF,2023/24,35,1710,0,0,0,0.4,5,Inter,Serie A,DF,2024/25,36
+Franck Honorat,1996,2345,3,0,3,1.6,Gladbach,Bundesliga,"DF,FW",2023/24,27,1439,4,0,4,4.5,31,Gladbach,Bundesliga,FW,2024/25,28
+Frank Magri,1999,1438,5,0,5,3.1,Toulouse,Ligue 1,"FW,MF",2023/24,24,1516,5,0,5,6.0,44,Toulouse,Ligue 1,"FW,MF",2024/25,25
+Frank Onyeka,1998,1161,1,0,1,2.2,Brentford,Premier League,MF,2023/24,25,2611,0,0,0,1.4,24,Augsburg,Bundesliga,MF,2024/25,26
+Frederic Guilbert,1994,2490,2,0,2,1.1,Strasbourg,Ligue 1,"DF,MF",2023/24,29,2435,0,0,0,0.3,11,Lecce,Serie A,DF,2024/25,30
+Frenkie de Jong,1997,1634,2,0,2,0.7,Barcelona,La Liga,MF,2023/24,26,1143,2,0,2,0.7,5,Barcelona,La Liga,MF,2024/25,27
+Gabriel Gudmundsson,1999,1267,1,0,1,1.1,Lille,Ligue 1,"DF,FW",2023/24,24,1785,2,0,2,0.7,18,Lille,Ligue 1,DF,2024/25,25
+Gabriel Magalhães,1997,3044,4,0,4,4.3,Arsenal,Premier League,DF,2023/24,26,2363,3,0,3,2.6,22,Arsenal,Premier League,DF,2024/25,27
+Gabriel Martinelli,2001,2019,6,0,6,6.8,Arsenal,Premier League,FW,2023/24,22,2290,8,0,8,7.4,55,Arsenal,Premier League,"FW,MF",2024/25,23
+Gabriel Osho,1998,1846,2,0,2,1.1,Luton Town,Premier League,DF,2023/24,25,1654,1,0,1,1.0,7,Auxerre,Ligue 1,DF,2024/25,26
+Gabriel Strefezza,1997,1112,1,1,0,1.7,Lecce,Serie A,FW,2023/24,26,2619,6,0,6,3.7,58,Como,Serie A,"FW,MF",2024/25,27
+Gabriel Suazo,1997,2357,0,0,0,0.7,Toulouse,Ligue 1,DF,2023/24,26,2163,0,0,0,0.8,7,Toulouse,Ligue 1,DF,2024/25,27
+Gabriele Zappa,1999,2561,1,0,1,1.5,Cagliari,Serie A,DF,2023/24,24,3060,2,0,2,0.9,11,Cagliari,Serie A,DF,2024/25,25
+Gaetano Oristanio,2002,1104,2,0,2,1.8,Cagliari,Serie A,"FW,MF",2023/24,21,2315,3,0,3,4.1,44,Venezia,Serie A,"FW,MF",2024/25,22
+Gautier Lloris,1995,2778,2,0,2,2.1,Le Havre,Ligue 1,DF,2023/24,28,2768,2,0,2,1.2,11,Le Havre,Ligue 1,DF,2024/25,29
+Gavi,2004,944,1,0,1,0.9,Barcelona,La Liga,"MF,FW",2023/24,19,1085,1,0,1,0.9,11,Barcelona,La Liga,"MF,FW",2024/25,20
+Gaëtan Laborde,1994,1906,5,1,4,6.1,Nice,Ligue 1,"FW,MF",2023/24,29,1829,11,4,7,8.6,70,Nice,Ligue 1,FW,2024/25,30
+Geoffrey Kondogbia,1993,1463,0,0,0,0.4,Marseille,Ligue 1,MF,2023/24,30,2020,0,0,0,0.5,8,Marseille,Ligue 1,"DF,MF",2024/25,31
+Georges Mikautadze,2000,1747,13,3,10,7.2,Metz,Ligue 1,FW,2023/24,23,1449,11,3,8,7.0,52,Lyon,Ligue 1,FW,2024/25,24
+Giacomo Raspadori,2000,1584,5,0,5,4.5,Napoli,Serie A,"FW,MF",2023/24,23,1103,6,0,6,4.0,42,Napoli,Serie A,"FW,MF",2024/25,24
+Giangiacomo Magnani,1995,2444,0,0,0,0.5,Hellas Verona,Serie A,DF,2023/24,28,1065,1,0,1,1.1,11,Hellas Verona,Serie A,DF,2024/25,29
+Gianluca Gaetano,2000,906,5,1,4,1.1,Cagliari,Serie A,"FW,MF",2023/24,23,1009,2,0,2,4.9,30,Cagliari,Serie A,"MF,FW",2024/25,24
+Gianluca Mancini,1996,2869,4,0,4,1.9,Roma,Serie A,DF,2023/24,27,3143,2,0,2,1.7,22,Roma,Serie A,DF,2024/25,28
+Giorgos Kyriakopoulos,1996,1712,0,0,0,1.2,Monza,Serie A,DF,2023/24,27,2845,2,0,2,0.9,27,Monza,Serie A,DF,2024/25,28
+Giovanni Di Lorenzo,1993,3234,1,0,1,3.1,Napoli,Serie A,DF,2023/24,30,3330,3,0,3,2.8,21,Napoli,Serie A,DF,2024/25,31
+Giovanni Fabbian,2003,1057,5,0,5,4.2,Bologna,Serie A,"MF,FW",2023/24,20,1023,3,0,3,2.3,21,Bologna,Serie A,MF,2024/25,21
+Giuseppe Pezzella,1997,1085,0,0,0,0.2,Empoli,Serie A,DF,2023/24,26,2878,0,0,0,0.6,15,Empoli,Serie A,"DF,FW",2024/25,27
+Gonçalo Guedes,1996,951,3,0,3,2.3,Villarreal,La Liga,"FW,MF",2023/24,27,995,2,0,2,3.2,27,Wolves,Premier League,"MF,FW",2024/25,28
+Gonçalo Ramos,2001,1419,11,1,10,10.2,Paris S-G,Ligue 1,FW,2023/24,22,1066,10,2,8,11.3,52,Paris S-G,Ligue 1,FW,2024/25,23
+Gorka Guruzeta,1996,2217,14,0,14,10.8,Athletic Club,La Liga,FW,2023/24,27,1840,7,0,7,6.6,59,Athletic Club,La Liga,FW,2024/25,28
+Granit Xhaka,1992,2821,3,0,3,1.8,Leverkusen,Bundesliga,MF,2023/24,31,2888,2,0,2,0.9,21,Leverkusen,Bundesliga,MF,2024/25,32
+Guela Doué,2002,1234,0,0,0,0.5,Rennes,Ligue 1,DF,2023/24,21,2717,1,0,1,0.8,18,Strasbourg,Ligue 1,DF,2024/25,22
+Guido Rodríguez,1994,1846,2,0,2,0.7,Betis,La Liga,MF,2023/24,29,1149,0,0,0,0.2,8,West Ham,Premier League,MF,2024/25,30
+Guillermo Maripán,1994,1767,1,0,1,0.4,Monaco,Ligue 1,DF,2023/24,29,2340,1,0,1,0.9,12,Torino,Serie A,DF,2024/25,30
+Gustav Isaksen,2001,1074,3,0,3,1.6,Lazio,Serie A,FW,2023/24,22,2210,4,0,4,5.2,54,Lazio,Serie A,FW,2024/25,23
+Habib Diarra,2004,2305,3,1,2,2.7,Strasbourg,Ligue 1,"MF,FW",2023/24,19,2352,4,2,2,1.8,25,Strasbourg,Ligue 1,"MF,FW",2024/25,20
+Hakan Çalhanoğlu,1994,2556,13,10,3,2.3,Inter,Serie A,MF,2023/24,29,1879,5,3,2,1.3,41,Inter,Serie A,MF,2024/25,30
+Hamza Rafia,1999,1204,1,0,1,0.8,Lecce,Serie A,MF,2023/24,24,1058,0,0,0,0.5,10,Lecce,Serie A,MF,2024/25,25
+Hans Hateboer,1994,1113,0,0,0,0.3,Atalanta,Serie A,DF,2023/24,29,1684,0,0,0,0.4,8,Rennes,Ligue 1,DF,2024/25,30
+Harry Kane,1993,2839,36,5,31,26.7,Bayern Munich,Bundesliga,FW,2023/24,30,2381,26,9,17,13.3,105,Bayern Munich,Bundesliga,FW,2024/25,31
+Harry Maguire,1993,1653,2,0,2,2.0,Manchester Utd,Premier League,DF,2023/24,30,1758,1,0,1,1.8,15,Manchester Utd,Premier League,DF,2024/25,31
+Harry Wilson,1997,1620,4,0,4,3.4,Fulham,Premier League,FW,2023/24,26,1162,6,0,6,4.2,43,Fulham,Premier League,"FW,MF",2024/25,27
+Hassane Kamara,1994,2225,1,0,1,1.9,Udinese,Serie A,DF,2023/24,29,2001,1,0,1,0.9,17,Udinese,Serie A,DF,2024/25,30
+Henrikh Mkhitaryan,1989,2785,2,0,2,3.6,Inter,Serie A,MF,2023/24,34,2328,1,0,1,1.5,23,Inter,Serie A,MF,2024/25,35
+Hicham Boudaoui,1999,1613,2,0,2,3.3,Nice,Ligue 1,MF,2023/24,24,2435,2,0,2,2.7,39,Nice,Ligue 1,MF,2024/25,25
+Hugo Duro,1999,2976,13,0,13,11.5,Valencia,La Liga,FW,2023/24,24,2166,11,1,10,8.6,48,Valencia,La Liga,FW,2024/25,25
+Hugo Larsson,2004,1886,2,0,2,1.3,Eint Frankfurt,Bundesliga,MF,2023/24,19,2393,3,0,3,3.1,21,Eint Frankfurt,Bundesliga,MF,2024/25,20
+Hugo Magnetti,1998,2340,2,0,2,2.4,Brest,Ligue 1,MF,2023/24,25,2323,1,0,1,0.8,19,Brest,Ligue 1,MF,2024/25,26
+Hákon Arnar Haraldsson,2003,1284,2,0,2,0.8,Lille,Ligue 1,"FW,MF",2023/24,20,1755,5,0,5,3.8,35,Lille,Ligue 1,"MF,FW",2024/25,21
+Iago Aspas,1987,2707,9,3,6,7.5,Celta Vigo,La Liga,FW,2023/24,36,1745,10,5,5,4.0,46,Celta Vigo,La Liga,"FW,MF",2024/25,37
+Ian Maatsen,2002,1473,2,0,2,1.7000000000000002,Dortmund,Bundesliga,DF,2023/24,21,1139,1,0,1,0.9,19,Aston Villa,Premier League,DF,2024/25,22
+Ibrahima Konaté,1999,1574,0,0,0,0.7,Liverpool,Premier League,DF,2023/24,24,2560,1,0,1,1.7,19,Liverpool,Premier League,DF,2024/25,25
+Ibrahima Sissoko,1997,1642,0,0,0,1.0,Strasbourg,Ligue 1,MF,2023/24,26,2610,2,0,2,1.7,25,Bochum,Bundesliga,MF,2024/25,27
+Idrissa Gana Gueye,1989,1884,4,0,4,1.3,Everton,Premier League,MF,2023/24,34,3063,0,0,0,1.1,27,Everton,Premier League,MF,2024/25,35
+Iglesias,1998,1412,0,0,0,0.6,Getafe,La Liga,"DF,FW",2023/24,25,2888,0,0,0,1.6,21,Getafe,La Liga,DF,2024/25,26
+Igor,1998,1637,0,0,0,0.3,Brighton,Premier League,DF,2023/24,25,961,0,0,0,0.0,1,Brighton,Premier League,DF,2024/25,26
+Igor Zubeldia,1997,2518,0,0,0,0.8,Real Sociedad,La Liga,DF,2023/24,26,2269,0,0,0,0.6,12,Real Sociedad,La Liga,DF,2024/25,27
+Iliman Ndiaye,2000,1618,3,0,3,4.5,Marseille,Ligue 1,"FW,MF",2023/24,23,2430,9,2,7,4.7,35,Everton,Premier League,FW,2024/25,24
+Illia Zabarnyi,2002,3330,1,0,1,1.1,Bournemouth,Premier League,DF,2023/24,21,3109,0,0,0,1.3,12,Bournemouth,Premier League,DF,2024/25,22
+Isaac Palazón Camacho,1994,2791,4,2,2,4.4,Rayo Vallecano,La Liga,"MF,FW",2023/24,29,2162,4,0,4,4.7,61,Rayo Vallecano,La Liga,"MF,FW",2024/25,30
+Isak Hien,1999,1801,0,0,0,0.6000000000000001,Atalanta,Serie A,DF,2023/24,24,2327,0,0,0,1.0,8,Atalanta,Serie A,DF,2024/25,25
+Isco,1992,2326,8,2,6,6.7,Betis,La Liga,MF,2023/24,31,1547,9,5,4,3.9,38,Betis,La Liga,MF,2024/25,32
+Ismaila Sarr,1998,1447,3,0,3,3.2,Marseille,Ligue 1,"FW,MF",2023/24,25,2711,8,0,8,10.7,59,Crystal Palace,Premier League,MF,2024/25,26
+Ismaily,1990,2465,1,0,1,0.3,Lille,Ligue 1,DF,2023/24,33,904,0,0,0,0.7,10,Lille,Ligue 1,DF,2024/25,34
+Ismaël Bennacer,1997,1151,2,1,1,0.9,Milan,Serie A,MF,2023/24,26,946,0,0,0,0.2,6,Marseille,Ligue 1,MF,2024/25,27
+Ismaël Doukouré,2003,1656,0,0,0,0.3,Strasbourg,Ligue 1,"MF,DF",2023/24,20,2639,1,0,1,0.6,3,Strasbourg,Ligue 1,"DF,MF",2024/25,21
+Issa Diop,1997,1424,0,0,0,0.3,Fulham,Premier League,DF,2023/24,26,1339,0,0,0,0.5,5,Fulham,Premier League,DF,2024/25,27
+Issiaga Sylla,1994,1455,1,0,1,1.4,Montpellier,Ligue 1,"DF,FW",2023/24,29,1156,1,0,1,1.8,11,Montpellier,Ligue 1,DF,2024/25,30
+Ivan Ilić,2001,2098,3,0,3,2.1,Torino,Serie A,MF,2023/24,22,920,1,0,1,0.9,11,Torino,Serie A,MF,2024/25,23
+Ivan Ordets,1992,1880,1,0,1,1.3,Bochum,Bundesliga,DF,2023/24,31,1861,0,0,0,0.7,11,Bochum,Bundesliga,DF,2024/25,32
+Iván Balliu,1992,2873,0,0,0,0.7,Rayo Vallecano,La Liga,DF,2023/24,31,1200,0,0,0,0.0,1,Rayo Vallecano,La Liga,DF,2024/25,32
+Iván Martín,1999,2729,5,0,5,2.9,Girona,La Liga,MF,2023/24,24,2039,1,0,1,1.8,11,Girona,La Liga,MF,2024/25,25
+Iñaki Williams,1994,2844,12,0,12,9.4,Athletic Club,La Liga,FW,2023/24,29,2652,6,0,6,7.6,63,Athletic Club,La Liga,FW,2024/25,30
+Iñigo Martínez,1991,1296,0,0,0,0.4,Barcelona,La Liga,DF,2023/24,32,2490,0,0,0,0.5,13,Barcelona,La Liga,DF,2024/25,33
+Iñigo Ruiz de Galarreta,1993,2091,1,0,1,0.3,Athletic Club,La Liga,MF,2023/24,30,1477,0,0,0,0.5,11,Athletic Club,La Liga,MF,2024/25,31
+Jack Harrison,1996,2214,3,0,3,3.6,Everton,Premier League,"MF,FW",2023/24,27,2076,1,0,1,3.5,29,Everton,Premier League,FW,2024/25,28
+Jackson Tchatchoua,2001,1725,0,0,0,0.0,Hellas Verona,Serie A,DF,2023/24,22,3167,2,0,2,1.6,18,Hellas Verona,Serie A,"DF,MF",2024/25,23
+Jacob Murphy,1995,1189,3,0,3,2.1,Newcastle Utd,Premier League,"FW,DF",2023/24,28,2360,8,0,8,5.7,43,Newcastle Utd,Premier League,FW,2024/25,29
+Jacopo Fazzini,2003,1232,1,0,1,1.2,Empoli,Serie A,MF,2023/24,20,1383,4,0,4,3.1,27,Empoli,Serie A,MF,2024/25,21
+Jadon Sancho,2000,1026,2,0,2,0.7,Dortmund,Bundesliga,"FW,MF",2023/24,23,1764,3,0,3,2.2,24,Chelsea,Premier League,FW,2024/25,24
+Jaka Bijol,1999,2084,0,0,0,1.9,Udinese,Serie A,DF,2023/24,24,2963,1,0,1,2.0,19,Udinese,Serie A,DF,2024/25,25
+Jake O'Brien,2001,2369,4,0,4,3.6,Lyon,Ligue 1,DF,2023/24,22,1571,2,0,2,0.8,6,Everton,Premier League,DF,2024/25,23
+Jakub Kiwior,2000,946,1,0,1,0.8,Arsenal,Premier League,DF,2023/24,23,1122,1,0,1,0.2,3,Arsenal,Premier League,DF,2024/25,24
+Jamal Musiala,2003,1755,10,0,10,7.9,Bayern Munich,Bundesliga,"MF,FW",2023/24,20,1798,12,0,12,9.3,68,Bayern Munich,Bundesliga,MF,2024/25,21
+James Garner,2001,3004,1,0,1,2.7,Everton,Premier League,MF,2023/24,22,1594,0,0,0,0.7,12,Everton,Premier League,"MF,DF",2024/25,23
+James Maddison,1996,2135,4,0,4,6.4,Tottenham,Premier League,MF,2023/24,27,1809,9,0,9,5.8,39,Tottenham,Premier League,MF,2024/25,28
+James Tarkowski,1992,3419,1,0,1,2.6,Everton,Premier League,DF,2023/24,31,2922,1,0,1,1.3,15,Everton,Premier League,DF,2024/25,32
+James Ward-Prowse,1994,3001,7,2,5,4.4,West Ham,Premier League,MF,2023/24,29,1439,1,0,1,1.7000000000000002,15,West Ham,Premier League,MF,2024/25,30
+Jamie Leweling,2001,1523,4,0,4,6.1,Stuttgart,Bundesliga,"FW,MF",2023/24,22,1663,2,0,2,1.6,29,Stuttgart,Bundesliga,"MF,FW",2024/25,23
+Jan Paul van Hecke,2000,2369,0,0,0,1.2,Brighton,Premier League,DF,2023/24,23,2958,1,0,1,1.3,17,Brighton,Premier League,DF,2024/25,24
+Jan Schöppner,1999,1998,2,0,2,1.1,Heidenheim,Bundesliga,MF,2023/24,24,2681,4,0,4,3.9,41,Heidenheim,Bundesliga,MF,2024/25,25
+Janik Haberer,1994,1221,1,0,1,0.8,Union Berlin,Bundesliga,"MF,DF",2023/24,29,1696,0,0,0,0.7,15,Union Berlin,Bundesliga,"MF,DF",2024/25,30
+Jarrad Branthwaite,2002,3116,3,0,3,1.7,Everton,Premier League,DF,2023/24,21,2511,0,0,0,1.2,10,Everton,Premier League,DF,2024/25,22
+Jarrod Bowen,1996,3019,16,0,16,11.6,West Ham,Premier League,FW,2023/24,27,2973,13,1,12,7.8,86,West Ham,Premier League,"FW,MF",2024/25,28
+Javi Galán,1994,1163,0,0,0,0.1,Real Sociedad,La Liga,DF,2023/24,29,1784,0,0,0,0.2,9,Atlético Madrid,La Liga,DF,2024/25,30
+Javi Hernández,1998,2514,1,0,1,1.4,Cádiz,La Liga,DF,2023/24,25,2389,2,0,2,0.8,17,Leganés,La Liga,DF,2024/25,26
+Javi López,2002,2386,1,0,1,0.9,Alavés,La Liga,DF,2023/24,21,1936,0,0,0,0.1,5,Real Sociedad,La Liga,DF,2024/25,22
+Javier Guerra,2003,2498,4,0,4,2.7,Valencia,La Liga,MF,2023/24,20,2581,3,0,3,2.2,47,Valencia,La Liga,MF,2024/25,21
+Javier Muñoz,1995,2640,2,0,2,2.5,Las Palmas,La Liga,MF,2023/24,28,2588,1,0,1,1.3,25,Las Palmas,La Liga,"MF,DF",2024/25,29
+Jean-Charles Castelletto,1995,2464,2,0,2,0.6,Nantes,Ligue 1,DF,2023/24,28,2620,0,0,0,1.8,17,Nantes,Ligue 1,"DF,MF",2024/25,29
+Jean-Clair Todibo,1999,2651,0,0,0,0.6,Nice,Ligue 1,DF,2023/24,24,1825,0,0,0,0.4,5,West Ham,Premier League,DF,2024/25,25
+Jean-Philippe Mateta,1997,2282,16,2,14,9.4,Crystal Palace,Premier League,FW,2023/24,26,2648,14,2,12,11.9,68,Crystal Palace,Premier League,FW,2024/25,27
+Jean-Ricner Bellegarde,1998,1227,4,0,4,2.2,Wolves,Premier League,"MF,FW",2023/24,25,1677,2,0,2,1.5,22,Wolves,Premier League,"MF,FW",2024/25,26
+Jefferson Lerma,1994,2400,1,0,1,2.7,Crystal Palace,Premier League,"MF,DF",2023/24,29,2274,0,0,0,1.1,26,Crystal Palace,Premier League,"MF,DF",2024/25,30
+Jeffrey Gouweleeuw,1991,2593,1,0,1,1.3,Augsburg,Bundesliga,DF,2023/24,32,2944,1,0,1,0.9,17,Augsburg,Bundesliga,DF,2024/25,33
+Jens Cajuste,1999,1016,0,0,0,1.5,Napoli,Serie A,MF,2023/24,24,1959,1,0,1,0.7,12,Ipswich Town,Premier League,MF,2024/25,25
+Jens Stage,1996,2327,3,0,3,4.4,Werder Bremen,Bundesliga,MF,2023/24,27,2204,10,0,10,7.2,44,Werder Bremen,Bundesliga,MF,2024/25,28
+Jeremie Boga,1997,1998,6,0,6,4.3,Nice,Ligue 1,FW,2023/24,26,1054,1,0,1,2.3,30,Nice,Ligue 1,"MF,FW",2024/25,27
+Jeremie Frimpong,2000,2251,9,0,9,8.2,Leverkusen,Bundesliga,DF,2023/24,23,2314,5,0,5,4.1,34,Leverkusen,Bundesliga,"DF,MF",2024/25,24
+Jeremy Doku,2002,1706,4,0,4,3.1,Manchester City,Premier League,"FW,MF",2023/24,21,1516,3,0,3,1.3,29,Manchester City,Premier League,"FW,MF",2024/25,22
+Jesús Areso,1999,2660,1,0,1,0.2,Osasuna,La Liga,DF,2023/24,24,3079,0,0,0,0.2,8,Osasuna,La Liga,DF,2024/25,25
+Jhon Lucumí,1998,2217,0,0,0,0.8,Bologna,Serie A,DF,2023/24,25,2614,0,0,0,0.6,13,Bologna,Serie A,DF,2024/25,26
+Jim Allevinah,1995,1861,2,0,2,2.6,Clermont Foot,Ligue 1,"MF,DF",2023/24,28,1750,1,0,1,4.2,35,Angers,Ligue 1,FW,2024/25,29
+Joachim Andersen,1996,3415,2,0,2,1.7,Crystal Palace,Premier League,DF,2023/24,27,2673,0,0,0,1.0,20,Fulham,Premier League,DF,2024/25,28
+Joakim Mæhle,1997,2452,2,0,2,1.4,Wolfsburg,Bundesliga,"DF,MF",2023/24,26,2188,3,0,3,2.0,18,Wolfsburg,Bundesliga,DF,2024/25,27
+Joe Scally,2002,2236,1,0,1,0.6,Gladbach,Bundesliga,DF,2023/24,21,2578,0,0,0,0.4,6,Gladbach,Bundesliga,DF,2024/25,22
+Joelinton,1996,1279,2,0,2,3.1,Newcastle Utd,Premier League,"MF,FW",2023/24,27,2393,4,0,4,3.9,45,Newcastle Utd,Premier League,"MF,FW",2024/25,28
+Johan Mojica,1992,2041,0,0,0,1.0,Osasuna,La Liga,DF,2023/24,31,2755,1,0,1,0.9,17,Mallorca,La Liga,DF,2024/25,32
+Johan Vásquez,1998,2850,1,0,1,1.9,Genoa,Serie A,DF,2023/24,25,3041,3,0,3,2.4,36,Genoa,Serie A,DF,2024/25,26
+John McGinn,1994,2999,6,0,6,5.0,Aston Villa,Premier League,"MF,FW",2023/24,29,2223,1,0,1,2.8,31,Aston Villa,Premier League,"MF,FW",2024/25,30
+Johnny Cardoso,2001,1328,1,0,1,1.1,Betis,La Liga,MF,2023/24,22,2144,3,0,3,2.0,19,Betis,La Liga,MF,2024/25,23
+Jon Guridi,1995,2678,3,0,3,4.0,Alavés,La Liga,MF,2023/24,28,2080,3,1,2,3.4,23,Alavés,La Liga,"MF,FW",2024/25,29
+Jon Moncayola,1998,1800,1,0,1,0.6,Osasuna,La Liga,MF,2023/24,25,2099,0,0,0,1.6,21,Osasuna,La Liga,MF,2024/25,26
+Jonas Föhrenbach,1996,2788,0,0,0,0.5,Heidenheim,Bundesliga,DF,2023/24,27,1832,0,0,0,0.3,8,Heidenheim,Bundesliga,DF,2024/25,28
+Jonas Wind,1999,2651,11,0,11,8.5,Wolfsburg,Bundesliga,FW,2023/24,24,1966,9,1,8,4.0,38,Wolfsburg,Bundesliga,"FW,MF",2024/25,25
+Jonathan Burkardt,2000,1538,8,1,7,5.3,Mainz 05,Bundesliga,"FW,MF",2023/24,23,2109,18,2,16,13.2,70,Mainz 05,Bundesliga,FW,2024/25,24
+Jonathan Clauss,1992,2068,3,0,3,1.3,Marseille,Ligue 1,DF,2023/24,31,2303,3,0,3,2.2,26,Nice,Ligue 1,"DF,MF",2024/25,32
+Jonathan David,2000,2629,19,2,17,15.0,Lille,Ligue 1,FW,2023/24,23,2554,16,6,10,10.7,66,Lille,Ligue 1,FW,2024/25,24
+Jonathan Gradit,1992,2112,1,0,1,0.3,Lens,Ligue 1,DF,2023/24,31,2112,0,0,0,0.8,16,Lens,Ligue 1,DF,2024/25,32
+Jonathan Tah,1996,2631,4,0,4,2.1,Leverkusen,Bundesliga,DF,2023/24,27,2970,3,0,3,1.1,24,Leverkusen,Bundesliga,DF,2024/25,28
+Jordan Ayew,1991,2543,4,0,4,3.9,Crystal Palace,Premier League,"FW,MF",2023/24,32,1659,5,1,4,2.9,32,Leicester City,Premier League,"FW,MF",2024/25,33
+Jordan Ferri,1992,2031,1,0,1,0.6,Montpellier,Ligue 1,MF,2023/24,31,1773,0,0,0,0.4,14,Montpellier,Ligue 1,MF,2024/25,32
+Jordan Pefok,1996,1447,5,0,5,6.5,Gladbach,Bundesliga,FW,2023/24,27,1288,1,0,1,4.1000000000000005,34,Union Berlin,Bundesliga,FW,2024/25,28
+Jordan Veretout,1993,2183,1,0,1,2.9,Marseille,Ligue 1,MF,2023/24,30,1553,2,0,2,1.9,21,Lyon,Ligue 1,MF,2024/25,31
+Jordan Zemura,1999,1038,1,0,1,0.8,Udinese,Serie A,DF,2023/24,24,1415,1,0,1,1.0,14,Udinese,Serie A,DF,2024/25,25
+Jorge Herrando,2001,1644,0,0,0,0.4,Osasuna,La Liga,DF,2023/24,22,1366,1,0,1,1.2,12,Osasuna,La Liga,DF,2024/25,23
+Jorge de Frutos,1997,1549,2,0,2,2.6,Rayo Vallecano,La Liga,"FW,MF",2023/24,26,2495,6,0,6,6.3,52,Rayo Vallecano,La Liga,"FW,MF",2024/25,27
+Joris Chotard,2001,2587,0,0,0,0.6,Montpellier,Ligue 1,MF,2023/24,22,1892,1,0,1,1.3,19,Montpellier,Ligue 1,MF,2024/25,23
+Joseph Okumu,1997,1743,1,0,1,1.5,Reims,Ligue 1,DF,2023/24,26,1695,1,0,1,1.0,12,Reims,Ligue 1,DF,2024/25,27
+Josha Vagnoman,2000,1183,2,0,2,1.3,Stuttgart,Bundesliga,DF,2023/24,23,1834,1,0,1,1.5,15,Stuttgart,Bundesliga,"DF,MF",2024/25,24
+Joshua Kimmich,1995,2176,1,0,1,1.1,Bayern Munich,Bundesliga,"MF,DF",2023/24,28,2847,3,0,3,1.8,34,Bayern Munich,Bundesliga,MF,2024/25,29
+Joshua Zirkzee,2001,2759,11,2,9,7.4,Bologna,Serie A,FW,2023/24,22,1402,3,0,3,4.8,28,Manchester Utd,Premier League,"FW,MF",2024/25,23
+Josip Juranović,1995,1294,0,0,0,0.6,Union Berlin,Bundesliga,DF,2023/24,28,1159,0,0,0,0.3,6,Union Berlin,Bundesliga,"DF,MF",2024/25,29
+Josué Casimir,2001,2016,0,0,0,1.9,Le Havre,Ligue 1,"FW,DF",2023/24,22,1997,4,0,4,3.3,27,Le Havre,Ligue 1,"FW,MF",2024/25,23
+José Luis García Vayá,1998,3302,7,7,0,1.0,Valencia,La Liga,MF,2023/24,25,1742,2,2,0,0.5,12,Valencia,La Liga,MF,2024/25,26
+José Luis Gayà,1995,1791,1,0,1,0.5,Valencia,La Liga,DF,2023/24,28,1803,0,0,0,1.0,12,Valencia,La Liga,DF,2024/25,29
+José María Giménez,1995,1326,0,0,0,0.4,Atlético Madrid,La Liga,DF,2023/24,28,1999,0,0,0,0.4,5,Atlético Madrid,La Liga,DF,2024/25,29
+João Félix,1999,1540,7,0,7,8.7,Barcelona,La Liga,FW,2023/24,24,1129,3,0,3,4.9,49,Milan,Serie A,MF,2024/25,25
+João Gomes,2001,2649,2,0,2,1.7,Wolves,Premier League,MF,2023/24,22,2974,3,0,3,2.9,35,Wolves,Premier League,MF,2024/25,23
+João Pedro,2001,2045,9,4,5,7.9,Brighton,Premier League,"FW,MF",2023/24,22,1948,10,5,5,5.0,42,Brighton,Premier League,"FW,MF",2024/25,23
+Joël Veltman,1992,1588,1,0,1,0.4,Brighton,Premier League,DF,2023/24,31,1697,0,0,0,0.5,6,Brighton,Premier League,DF,2024/25,32
+Joško Gvardiol,2002,2328,4,0,4,3.1,Manchester City,Premier League,DF,2023/24,21,3277,5,0,5,4.3,40,Manchester City,Premier League,DF,2024/25,22
+Juan Cruz Armada,1992,1667,0,0,0,0.0,Osasuna,La Liga,DF,2023/24,31,1492,0,0,0,0.1,4,Osasuna,La Liga,DF,2024/25,32
+Juan Foyth,1998,1062,1,0,1,0.4,Villarreal,La Liga,DF,2023/24,25,1517,1,0,1,2.4,17,Villarreal,La Liga,DF,2024/25,26
+Juan Jesus,1991,2116,1,0,1,1.3,Napoli,Serie A,DF,2023/24,32,1074,0,0,0,0.3,3,Napoli,Serie A,DF,2024/25,33
+Juan Miranda,2000,1858,1,0,1,1.6,Betis,La Liga,DF,2023/24,23,2277,0,0,0,0.7,22,Bologna,Serie A,DF,2024/25,24
+Juanlu Sánchez,2003,1181,0,0,0,0.9,Sevilla,La Liga,DF,2023/24,20,1722,4,0,4,2.1,13,Sevilla,La Liga,"MF,DF",2024/25,21
+Juanmi Latasa,2001,1555,2,0,2,3.5,Getafe,La Liga,FW,2023/24,22,1398,3,0,3,4.2,40,Valladolid,La Liga,FW,2024/25,23
+Jude Bellingham,2003,2315,19,1,18,10.3,Real Madrid,La Liga,MF,2023/24,20,2488,9,1,8,9.9,60,Real Madrid,La Liga,MF,2024/25,21
+Jules Koundé,1998,2899,1,0,1,2.0,Barcelona,La Liga,DF,2023/24,25,2605,2,0,2,1.8,18,Barcelona,La Liga,DF,2024/25,26
+Julian Brandt,1996,2223,7,0,7,4.4,Dortmund,Bundesliga,"MF,FW",2023/24,27,2303,5,0,5,4.8,45,Dortmund,Bundesliga,MF,2024/25,28
+Julian Chabot,1998,2703,0,0,0,1.4,Köln,Bundesliga,DF,2023/24,25,2269,3,0,3,1.8,19,Stuttgart,Bundesliga,DF,2024/25,26
+Julian Ryerson,1997,1767,4,0,4,1.8,Dortmund,Bundesliga,DF,2023/24,26,2259,2,0,2,0.7,18,Dortmund,Bundesliga,DF,2024/25,27
+Julian Weigl,1995,2764,2,2,0,0.9,Gladbach,Bundesliga,MF,2023/24,28,2881,0,0,0,0.7,19,Gladbach,Bundesliga,MF,2024/25,29
+Julián Álvarez,2000,2647,11,2,9,11.5,Manchester City,Premier League,"MF,FW",2023/24,23,2509,17,4,13,11.0,70,Atlético Madrid,La Liga,FW,2024/25,24
+Junior Mwanga,2003,1450,1,0,1,1.4,Strasbourg,Ligue 1,"MF,FW",2023/24,20,1248,1,0,1,1.3,16,Le Havre,Ligue 1,MF,2024/25,21
+Junya Ito,1993,2714,3,0,3,4.5,Reims,Ligue 1,"FW,MF",2023/24,30,2690,4,0,4,4.6,31,Reims,Ligue 1,"FW,MF",2024/25,31
+Justin Kluivert,1999,1916,7,0,7,6.2,Bournemouth,Premier League,"MF,FW",2023/24,24,2340,12,6,6,5.6,57,Bournemouth,Premier League,MF,2024/25,25
+Justin Njinmah,2000,1016,6,0,6,4.9,Werder Bremen,Bundesliga,FW,2023/24,23,952,3,0,3,3.7,31,Werder Bremen,Bundesliga,"FW,MF",2024/25,24
+Jørgen Strand Larsen,2000,2863,13,0,13,14.5,Celta Vigo,La Liga,FW,2023/24,23,2587,14,0,14,10.3,54,Wolves,Premier League,FW,2024/25,24
+Kai Havertz,1999,2634,13,1,12,11.6,Arsenal,Premier League,"MF,FW",2023/24,24,1875,9,0,9,9.5,53,Arsenal,Premier League,"FW,MF",2024/25,25
+Kaoru Mitoma,1997,1486,3,0,3,3.5,Brighton,Premier League,FW,2023/24,26,2603,10,0,10,9.2,57,Brighton,Premier League,"FW,MF",2024/25,27
+Karim Adeyemi,2002,913,3,0,3,3.5,Dortmund,Bundesliga,"FW,MF",2023/24,21,1433,7,0,7,5.5,46,Dortmund,Bundesliga,"FW,MF",2024/25,22
+Karol Linetty,1995,1858,0,0,0,0.5,Torino,Serie A,MF,2023/24,28,1540,1,0,1,1.1,17,Torino,Serie A,MF,2024/25,29
+Keane Lewis-Potter,2001,1441,3,0,3,6.3,Brentford,Premier League,"FW,DF",2023/24,22,3093,1,0,1,3.1,28,Brentford,Premier League,"DF,FW",2024/25,23
+Keito Nakamura,2000,1381,4,0,4,3.2,Reims,Ligue 1,"FW,MF",2023/24,23,2649,11,0,11,9.1,84,Reims,Ligue 1,"FW,MF",2024/25,24
+Kenan Yıldız,2005,952,2,0,2,1.6,Juventus,Serie A,"FW,DF",2023/24,18,2402,7,0,7,4.3,61,Juventus,Serie A,"FW,MF",2024/25,19
+Kenny Lala,1991,2970,2,0,2,0.5,Brest,Ligue 1,DF,2023/24,32,2686,3,3,0,0.6,9,Brest,Ligue 1,DF,2024/25,33
+Keven Schlotterbeck,1997,2185,5,0,5,2.0,Bochum,Bundesliga,DF,2023/24,26,1297,3,0,3,0.8,12,Augsburg,Bundesliga,DF,2024/25,27
+Kevin Akpoguma,1995,1097,0,0,0,0.3,Hoffenheim,Bundesliga,DF,2023/24,28,2220,0,0,0,0.1,5,Hoffenheim,Bundesliga,DF,2024/25,29
+Kevin Danso,1998,2655,1,0,1,1.8,Lens,Ligue 1,DF,2023/24,25,1922,0,0,0,0.9,17,Lens,Ligue 1,DF,2024/25,26
+Kevin De Bruyne,1991,1221,4,0,4,2.4,Manchester City,Premier League,MF,2023/24,32,1702,4,0,4,5.1,57,Manchester City,Premier League,"MF,FW",2024/25,33
+Kevin Kampl,1990,1363,1,0,1,0.2,RB Leipzig,Bundesliga,MF,2023/24,33,1593,1,0,1,0.8,7,RB Leipzig,Bundesliga,MF,2024/25,34
+Kevin Stöger,1993,2668,7,4,3,3.1,Bochum,Bundesliga,MF,2023/24,30,1551,3,2,1,2.3,24,Gladbach,Bundesliga,MF,2024/25,31
+Kevin Vogt,1991,2642,0,0,0,0.7,Union Berlin,Bundesliga,DF,2023/24,32,1367,1,1,0,0.0,0,Union Berlin,Bundesliga,DF,2024/25,33
+Khalil Fayad,2004,1025,3,0,3,1.9,Montpellier,Ligue 1,"FW,MF",2023/24,19,1028,0,0,0,1.3,17,Montpellier,Ligue 1,"MF,FW",2024/25,20
+Khvicha Kvaratskhelia,2001,2737,11,0,11,11.1,Napoli,Serie A,FW,2023/24,22,2094,9,1,8,6.699999999999999,83,Napoli,Serie A,"FW,MF",2024/25,23
+Khéphren Thuram,2001,2108,1,0,1,3.4,Nice,Ligue 1,MF,2023/24,22,2326,4,0,4,3.5,36,Juventus,Serie A,MF,2024/25,23
+Kieran Trippier,1990,2236,1,0,1,0.7,Newcastle Utd,Premier League,DF,2023/24,33,1309,0,0,0,0.1,4,Newcastle Utd,Premier League,DF,2024/25,34
+Kike Salas,2002,1605,3,0,3,0.8,Sevilla,La Liga,DF,2023/24,21,2238,3,0,3,1.9,23,Sevilla,La Liga,DF,2024/25,22
+Kiko Femenía,1991,1583,0,0,0,0.0,Villarreal,La Liga,DF,2023/24,32,2227,0,0,0,0.4,3,Villarreal,La Liga,DF,2024/25,33
+Kiké,1989,1423,3,0,3,6.9,Alavés,La Liga,"FW,MF",2023/24,34,2542,13,3,10,7.2,60,Alavés,La Liga,FW,2024/25,35
+Kim Min-jae,1996,1970,1,0,1,0.8,Bayern Munich,Bundesliga,DF,2023/24,27,2283,2,0,2,1.6,7,Bayern Munich,Bundesliga,DF,2024/25,28
+Kingsley Coman,1996,1113,3,0,3,2.8,Bayern Munich,Bundesliga,FW,2023/24,27,1282,5,0,5,4.3,44,Bayern Munich,Bundesliga,FW,2024/25,28
+Kingsley Ehizibue,1995,955,0,0,0,1.3,Udinese,Serie A,DF,2023/24,28,2498,0,0,0,1.2,14,Udinese,Serie A,DF,2024/25,29
+Kirian Rodríguez,1996,3211,6,0,6,2.1,Las Palmas,La Liga,MF,2023/24,27,1758,0,0,0,1.6,21,Las Palmas,La Liga,MF,2024/25,28
+Ko Itakura,1997,1596,3,0,3,1.3,Gladbach,Bundesliga,"DF,MF",2023/24,26,2790,3,0,3,1.6,21,Gladbach,Bundesliga,DF,2024/25,27
+Kobbie Mainoo,2005,1924,3,0,3,0.9,Manchester Utd,Premier League,MF,2023/24,18,1651,0,0,0,0.7,15,Manchester Utd,Premier League,MF,2024/25,19
+Koke,1992,2493,0,0,0,0.4,Atlético Madrid,La Liga,MF,2023/24,31,1926,1,0,1,1.1,11,Atlético Madrid,La Liga,MF,2024/25,32
+Koni De Winter,2002,2380,0,0,0,0.8,Genoa,Serie A,DF,2023/24,21,2135,3,0,3,2.1,13,Genoa,Serie A,DF,2024/25,22
+Konrad Laimer,1997,1772,0,0,0,1.0,Bayern Munich,Bundesliga,"DF,MF",2023/24,26,1699,2,0,2,2.1,18,Bayern Munich,Bundesliga,DF,2024/25,27
+Konstantinos Mavropanos,1997,1500,1,0,1,1.2,West Ham,Premier League,DF,2023/24,26,2045,0,0,0,1.5,18,West Ham,Premier League,DF,2024/25,27
+Kristijan Jakić,1997,1251,2,0,2,0.8,Augsburg,Bundesliga,MF,2023/24,26,2306,0,0,0,0.8,18,Augsburg,Bundesliga,MF,2024/25,27
+Kristoffer Ajer,1998,1832,2,0,2,1.3,Brentford,Premier League,DF,2023/24,25,1438,0,0,0,1.0,9,Brentford,Premier League,DF,2024/25,26
+Kyle Walker,1990,2767,0,0,0,0.4,Manchester City,Premier League,DF,2023/24,33,1629,0,0,0,0.1,7,Manchester City,Premier League,DF,2024/25,34
+Kylian Mbappé,1998,2158,27,6,21,14.5,Paris S-G,Ligue 1,FW,2023/24,25,2907,31,7,24,18.6,152,Real Madrid,La Liga,FW,2024/25,26
+Lamine Camara,2004,2255,1,0,1,1.4,Metz,Ligue 1,MF,2023/24,19,2054,2,0,2,2.3,26,Monaco,Ligue 1,MF,2024/25,20
+Lamine Yamal,2007,2201,5,0,5,5.2,Barcelona,La Liga,FW,2023/24,16,2856,9,0,9,9.8,144,Barcelona,La Liga,FW,2024/25,17
+Lassana Coulibaly,1996,2082,0,0,0,0.6,Salernitana,Serie A,MF,2023/24,27,2667,1,0,1,0.8,9,Lecce,Serie A,MF,2024/25,28
+Lautaro Martínez,1997,2656,24,2,22,15.3,Inter,Serie A,FW,2023/24,26,2474,12,0,12,13.5,99,Inter,Serie A,FW,2024/25,27
+Lazar Samardzic,2002,2372,6,1,5,2.8,Udinese,Serie A,MF,2023/24,21,1169,2,0,2,2.0,33,Atalanta,Serie A,MF,2024/25,22
+Leandro Paredes,1994,2634,3,3,0,1.0,Roma,Serie A,MF,2023/24,29,1373,3,2,1,0.7,24,Roma,Serie A,MF,2024/25,30
+Leandro Trossard,1994,1649,12,0,12,7.9,Arsenal,Premier League,"FW,MF",2023/24,29,2546,8,0,8,7.2,72,Arsenal,Premier League,FW,2024/25,30
+Lee Jae-sung,1992,2113,6,0,6,4.9,Mainz 05,Bundesliga,"MF,FW",2023/24,31,2650,7,0,7,5.3,40,Mainz 05,Bundesliga,MF,2024/25,32
+Lee Kang-in,2001,1464,3,0,3,1.5,Paris S-G,Ligue 1,"FW,MF",2023/24,22,1663,6,0,6,3.5,41,Paris S-G,Ligue 1,"FW,MF",2024/25,23
+Leny Yoro,2005,2673,2,0,2,1.5,Lille,Ligue 1,DF,2023/24,18,1165,0,0,0,0.7,5,Manchester Utd,Premier League,DF,2024/25,19
+Leo Skiri Østigård,1999,1625,1,0,1,0.6,Napoli,Serie A,DF,2023/24,24,2154,1,0,1,1.0,11,Rennes,Ligue 1,DF,2024/25,25
+Leon Bailey,1997,2068,10,0,10,6.3,Aston Villa,Premier League,"MF,FW",2023/24,26,1139,1,0,1,1.7,28,Aston Villa,Premier League,"FW,MF",2024/25,27
+Leon Goretzka,1995,2241,6,0,6,5.0,Bayern Munich,Bundesliga,MF,2023/24,28,1325,4,0,4,2.8,32,Bayern Munich,Bundesliga,"MF,DF",2024/25,29
+Leonardo Balerdi,1999,2271,2,0,2,0.9,Marseille,Ligue 1,DF,2023/24,24,2273,0,0,0,0.9,15,Marseille,Ligue 1,DF,2024/25,25
+Leonardo Bittencourt,1993,1578,1,0,1,2.2,Werder Bremen,Bundesliga,MF,2023/24,30,982,2,0,2,1.6,27,Werder Bremen,Bundesliga,MF,2024/25,31
+Leonardo Spinazzola,1993,1312,1,0,1,0.2,Roma,Serie A,DF,2023/24,30,1517,1,0,1,0.8,12,Napoli,Serie A,"DF,FW",2024/25,31
+Leroy Sané,1996,2137,8,0,8,10.9,Bayern Munich,Bundesliga,FW,2023/24,27,1637,11,0,11,10.2,67,Bayern Munich,Bundesliga,FW,2024/25,28
+Levi Colwill,2003,1797,1,0,1,1.3,Chelsea,Premier League,DF,2023/24,20,3149,2,0,2,1.9,17,Chelsea,Premier League,DF,2024/25,21
+Lewis Cook,1997,2786,0,0,0,0.4,Bournemouth,Premier League,MF,2023/24,26,2978,1,0,1,0.9,14,Bournemouth,Premier League,"MF,DF",2024/25,27
+Lewis Dunk,1991,2869,3,0,3,3.1,Brighton,Premier League,DF,2023/24,32,2083,0,0,0,0.8,12,Brighton,Premier League,DF,2024/25,33
+Lewis Ferguson,1999,2712,6,0,6,5.4,Bologna,Serie A,MF,2023/24,24,983,1,1,0,0.2,5,Bologna,Serie A,MF,2024/25,25
+Liberato Cacace,2000,1912,0,0,0,0.4,Empoli,Serie A,DF,2023/24,23,2230,2,0,2,2.6,29,Empoli,Serie A,"MF,DF",2024/25,24
+Lilian Brassier,1999,2677,3,0,3,1.1,Brest,Ligue 1,DF,2023/24,24,2013,1,0,1,1.7,19,Rennes,Ligue 1,DF,2024/25,25
+Lloyd Kelly,1998,1559,0,0,0,0.3,Bournemouth,Premier League,DF,2023/24,25,1316,0,0,0,0.8,10,Juventus,Serie A,DF,2024/25,26
+Logan Costa,2001,2650,1,0,1,1.4,Toulouse,Ligue 1,DF,2023/24,22,2677,2,0,2,0.7,12,Villarreal,La Liga,DF,2024/25,23
+Lorenz Assignon,2000,2245,2,0,2,0.8,Burnley,Premier League,DF,2023/24,23,2357,3,0,3,2.2,22,Rennes,Ligue 1,"DF,MF",2024/25,24
+Lorenzo Colombo,2002,1359,4,0,4,3.6,Monza,Serie A,FW,2023/24,21,2233,6,1,5,5.1,55,Empoli,Serie A,"FW,MF",2024/25,22
+Lorenzo Lucca,2000,2592,8,0,8,7.8,Udinese,Serie A,FW,2023/24,23,2353,12,1,11,6.8,64,Udinese,Serie A,FW,2024/25,24
+Lorenzo Pellegrini,1996,1859,8,1,7,4.0,Roma,Serie A,MF,2023/24,27,1626,2,1,1,3.9,41,Roma,Serie A,MF,2024/25,28
+Loïc Bade,2000,2277,0,0,0,0.9,Sevilla,La Liga,DF,2023/24,23,2686,1,0,1,0.6,13,Sevilla,La Liga,DF,2024/25,24
+Loïc Nego,1991,1561,0,0,0,1.3,Le Havre,Ligue 1,"DF,MF",2023/24,32,2459,0,0,0,0.8,11,Le Havre,Ligue 1,"DF,FW",2024/25,33
+Loïs Openda,2000,2697,24,2,22,19.7,RB Leipzig,Bundesliga,FW,2023/24,23,2453,9,0,9,8.2,77,RB Leipzig,Bundesliga,"FW,MF",2024/25,24
+Luca Netz,2003,2225,0,0,0,1.0,Gladbach,Bundesliga,DF,2023/24,20,969,0,0,0,0.2,3,Gladbach,Bundesliga,DF,2024/25,21
+Luca Ranieri,1999,2065,2,0,2,0.9,Fiorentina,Serie A,DF,2023/24,24,2981,0,0,0,1.1,10,Fiorentina,Serie A,DF,2024/25,25
+Lucas Beltrán,2001,1692,6,1,5,3.0,Fiorentina,Serie A,"FW,MF",2023/24,22,1864,5,2,3,3.1,26,Fiorentina,Serie A,"FW,MF",2024/25,23
+Lucas Beraldo,2003,1008,1,0,1,1.0,Paris S-G,Ligue 1,DF,2023/24,20,2011,1,0,1,0.9,12,Paris S-G,Ligue 1,DF,2024/25,21
+Lucas Digne,1993,2410,1,0,1,1.1,Aston Villa,Premier League,DF,2023/24,30,2351,0,0,0,0.8,13,Aston Villa,Premier League,DF,2024/25,31
+Lucas Höler,1994,2305,7,1,6,7.0,Freiburg,Bundesliga,"FW,MF",2023/24,29,1867,6,0,6,6.9,34,Freiburg,Bundesliga,"FW,MF",2024/25,30
+Lucas Paquetá,1997,2622,4,2,2,3.8,West Ham,Premier League,"FW,MF",2023/24,26,2380,4,2,2,3.7,39,West Ham,Premier League,"MF,FW",2024/25,27
+Lucas Torró,1994,1788,1,0,1,1.5,Osasuna,La Liga,MF,2023/24,29,2957,3,0,3,2.3,31,Osasuna,La Liga,MF,2024/25,30
+Lucas Vázquez,1991,1419,3,0,3,1.1,Real Madrid,La Liga,DF,2023/24,32,2189,1,0,1,1.4,15,Real Madrid,La Liga,DF,2024/25,33
+Ludovic Ajorque,1994,1360,2,0,2,3.7,Mainz 05,Bundesliga,FW,2023/24,29,2495,13,0,13,9.6,53,Brest,Ligue 1,FW,2024/25,30
+Ludovic Blas,1997,1563,4,1,3,3.1,Rennes,Ligue 1,"FW,MF",2023/24,26,2293,6,0,6,5.0,57,Rennes,Ligue 1,"MF,FW",2024/25,27
+Luis Díaz,1997,2629,8,0,8,11.9,Liverpool,Premier League,FW,2023/24,26,2399,13,0,13,12.0,71,Liverpool,Premier League,FW,2024/25,27
+Luis Milla,1994,2115,0,0,0,0.6,Getafe,La Liga,MF,2023/24,29,2875,1,1,0,1.0,31,Getafe,La Liga,MF,2024/25,30
+Luis Rioja,1993,2498,5,3,2,3.0,Alavés,La Liga,"FW,MF",2023/24,30,2854,5,2,3,1.7,28,Valencia,La Liga,"MF,FW",2024/25,31
+Luka Modrić,1985,1688,2,0,2,1.3,Real Madrid,La Liga,MF,2023/24,38,1827,2,0,2,1.6,22,Real Madrid,La Liga,MF,2024/25,39
+Lukas Klostermann,1996,1436,1,0,1,0.7,RB Leipzig,Bundesliga,DF,2023/24,27,1838,1,0,1,0.3,4,RB Leipzig,Bundesliga,DF,2024/25,28
+Lukas Kübler,1992,1847,1,0,1,0.6,Freiburg,Bundesliga,DF,2023/24,31,1842,5,0,5,2.7,18,Freiburg,Bundesliga,DF,2024/25,32
+Luke Thomas,2001,917,0,0,0,0.5,Sheffield Utd,Premier League,DF,2023/24,22,1110,0,0,0,0.4,5,Leicester City,Premier League,DF,2024/25,23
+M'Bala Nzola,1996,1552,3,1,2,3.7,Fiorentina,Serie A,FW,2023/24,27,1460,6,0,6,8.6,47,Lens,Ligue 1,FW,2024/25,28
+Mads Roerslev,1999,1985,1,0,1,0.9,Brentford,Premier League,DF,2023/24,24,1399,0,0,0,0.2,5,Brentford,Premier League,DF,2024/25,25
+Maghnes Akliouche,2002,1613,7,0,7,5.4,Monaco,Ligue 1,"MF,FW",2023/24,21,2406,5,1,4,8.4,61,Monaco,Ligue 1,"FW,MF",2024/25,22
+Mahdi Camara,1998,2020,7,1,6,4.1,Brest,Ligue 1,MF,2023/24,25,2659,5,0,5,4.1,49,Brest,Ligue 1,"MF,FW",2024/25,26
+Malick Thiaw,2001,1619,0,0,0,0.6,Milan,Serie A,DF,2023/24,22,1806,0,0,0,0.6,7,Milan,Serie A,DF,2024/25,23
+Malo Gusto,2003,1751,0,0,0,0.9,Chelsea,Premier League,DF,2023/24,20,1862,0,0,0,1.7,22,Chelsea,Premier League,DF,2024/25,21
+Manu Koné,2001,1561,1,0,1,1.2,Gladbach,Bundesliga,MF,2023/24,22,2572,2,0,2,3.4,34,Roma,Serie A,MF,2024/25,23
+Manu Morlanes,1999,1615,0,0,0,1.0,Mallorca,La Liga,MF,2023/24,24,1338,0,0,0,0.6,11,Mallorca,La Liga,MF,2024/25,25
+Manu Sánchez,2000,1775,0,0,0,0.5,Celta Vigo,La Liga,"DF,MF",2023/24,23,2634,1,0,1,1.7,12,Alavés,La Liga,DF,2024/25,24
+Manuel Akanji,1995,2511,2,0,2,1.9,Manchester City,Premier League,"DF,MF",2023/24,28,2014,0,0,0,1.6,15,Manchester City,Premier League,DF,2024/25,29
+Manuel Lazzari,1993,1671,0,0,0,1.0,Lazio,Serie A,DF,2023/24,30,1406,0,0,0,0.1,6,Lazio,Serie A,DF,2024/25,31
+Manuel Locatelli,1998,3008,1,0,1,1.3,Juventus,Serie A,MF,2023/24,25,2822,2,1,1,1.0,24,Juventus,Serie A,MF,2024/25,26
+Manuel Ugarte Ribeiro,2001,1932,0,0,0,0.6,Paris S-G,Ligue 1,MF,2023/24,22,1785,1,0,1,1.0,19,Manchester Utd,Premier League,MF,2024/25,23
+Marc Cucurella,1998,1782,0,0,0,1.1,Chelsea,Premier League,DF,2023/24,25,2988,5,0,5,2.8,24,Chelsea,Premier League,DF,2024/25,26
+Marc Guéhi,2000,2021,0,0,0,0.6,Crystal Palace,Premier League,DF,2023/24,23,3059,3,0,3,2.0,15,Crystal Palace,Premier League,DF,2024/25,24
+Marc Roca,1996,1980,2,0,2,1.1,Betis,La Liga,MF,2023/24,27,906,2,0,2,1.1,12,Betis,La Liga,MF,2024/25,28
+Marcel Sabitzer,1994,1961,4,1,3,2.8,Dortmund,Bundesliga,MF,2023/24,29,1616,1,0,1,1.8,21,Dortmund,Bundesliga,MF,2024/25,30
+Marco Asensio,1996,1113,4,0,4,3.2,Paris S-G,Ligue 1,"MF,FW",2023/24,27,1361,5,0,5,8.5,48,Aston Villa,Premier League,MF,2024/25,28
+Marco Brescianini,2000,2321,4,0,4,2.3,Frosinone,Serie A,MF,2023/24,23,991,4,0,4,3.1,20,Atalanta,Serie A,MF,2024/25,24
+Marco Friedl,1998,2197,1,0,1,0.2,Werder Bremen,Bundesliga,DF,2023/24,25,2161,0,0,0,0.5,4,Werder Bremen,Bundesliga,DF,2024/25,26
+Marcos Llorente,1995,2565,6,0,6,4.1,Atlético Madrid,La Liga,"MF,DF",2023/24,28,2513,2,0,2,0.8,16,Atlético Madrid,La Liga,"DF,MF",2024/25,29
+Marcos Senesi,1997,2242,4,0,4,2.0,Bournemouth,Premier League,DF,2023/24,26,1106,0,0,0,0.8,3,Bournemouth,Premier League,DF,2024/25,27
+Marcus Coco,1996,1481,1,0,1,0.8,Nantes,Ligue 1,"DF,FW",2023/24,27,951,0,0,0,0.1,2,Nantes,Ligue 1,DF,2024/25,28
+Marcus Pedersen,2000,1613,0,0,0,0.1,Sassuolo,Serie A,DF,2023/24,23,1362,0,0,0,0.6,8,Torino,Serie A,DF,2024/25,24
+Marcus Rashford,1997,2271,7,2,5,5.8,Manchester Utd,Premier League,FW,2023/24,26,1422,6,1,5,4.0,34,Manchester Utd,Premier League,"FW,MF",2024/25,27
+Marcus Tavernier,1999,2118,3,0,3,3.9,Bournemouth,Premier League,FW,2023/24,24,1939,3,0,3,5.5,57,Bournemouth,Premier League,"FW,MF",2024/25,25
+Marcus Thuram,1997,2687,13,0,13,14.3,Inter,Serie A,FW,2023/24,26,2200,14,0,14,9.9,64,Inter,Serie A,FW,2024/25,27
+Marin Pongračić,1997,3219,0,0,0,1.2,Lecce,Serie A,DF,2023/24,26,1292,0,0,0,0.2,2,Fiorentina,Serie A,DF,2024/25,27
+Mario Gila,2000,1809,0,0,0,0.5,Lazio,Serie A,DF,2023/24,23,2741,1,0,1,1.1,15,Lazio,Serie A,DF,2024/25,24
+Mario Götze,1992,2068,3,0,3,2.9,Eint Frankfurt,Bundesliga,MF,2023/24,31,1542,3,0,3,2.9,8,Eint Frankfurt,Bundesliga,"MF,FW",2024/25,32
+Mario Lemina,1993,2968,4,0,4,4.6,Wolves,Premier League,MF,2023/24,30,1364,1,0,1,1.4,18,Wolves,Premier League,"MF,DF",2024/25,31
+Mario Pašalić,1995,2051,6,2,4,5.5,Atalanta,Serie A,MF,2023/24,28,1967,3,0,3,5.8,45,Atalanta,Serie A,MF,2024/25,29
+Marius Bülter,1993,1351,1,0,1,1.4,Hoffenheim,Bundesliga,"DF,FW",2023/24,30,1729,7,0,7,3.7,37,Hoffenheim,Bundesliga,"FW,DF",2024/25,31
+Marius Wolf,1995,1166,0,0,0,0.6,Dortmund,Bundesliga,DF,2023/24,28,2144,1,0,1,0.7,12,Augsburg,Bundesliga,DF,2024/25,29
+Marquinhos,1994,1537,0,0,0,0.4,Paris S-G,Ligue 1,DF,2023/24,29,1725,2,0,2,1.1,8,Paris S-G,Ligue 1,DF,2024/25,30
+Marshall Munetsi,1996,2173,4,0,4,6.2,Reims,Ligue 1,MF,2023/24,27,2770,6,0,6,7.3,54,Reims,Ligue 1,MF,2024/25,28
+Marten de Roon,1991,2599,0,0,0,0.6,Atalanta,Serie A,"MF,DF",2023/24,32,3058,4,0,4,0.9,14,Atalanta,Serie A,"MF,DF",2024/25,33
+Martin Valjent,1995,2349,0,0,0,0.3,Mallorca,La Liga,DF,2023/24,28,2763,3,0,3,0.8,12,Mallorca,La Liga,DF,2024/25,29
+Martin Ødegaard,1998,3091,8,2,6,5.8,Arsenal,Premier League,MF,2023/24,25,2325,3,1,2,4.0,48,Arsenal,Premier League,MF,2024/25,26
+Martín Payero,1998,1796,2,0,2,1.5,Udinese,Serie A,MF,2023/24,25,1381,1,0,1,1.2,31,Udinese,Serie A,MF,2024/25,26
+Martín Zubimendi,1999,2654,4,0,4,2.7,Real Sociedad,La Liga,MF,2023/24,24,2962,2,0,2,2.6,24,Real Sociedad,La Liga,MF,2024/25,25
+Marvin,2000,1855,0,0,0,0.9,Las Palmas,La Liga,"FW,DF",2023/24,23,1038,0,0,0,0.2,5,Las Palmas,La Liga,"DF,FW",2024/25,24
+Marvin Ducksch,1994,2696,12,5,7,7.9,Werder Bremen,Bundesliga,FW,2023/24,29,2418,8,1,7,8.5,70,Werder Bremen,Bundesliga,FW,2024/25,30
+Marvin Friedrich,1995,1566,0,0,0,0.6,Gladbach,Bundesliga,DF,2023/24,28,989,0,0,0,0.4,7,Gladbach,Bundesliga,DF,2024/25,29
+Marvin Pieringer,1999,1513,3,0,3,2.3,Heidenheim,Bundesliga,"MF,FW",2023/24,24,2206,7,3,4,6.6,57,Heidenheim,Bundesliga,"FW,MF",2024/25,25
+Mason Greenwood,2001,2662,8,2,6,6.4,Getafe,La Liga,"MF,FW",2023/24,22,2804,21,7,14,9.1,111,Marseille,Ligue 1,"FW,MF",2024/25,23
+Mateo Kovačić,1994,1551,1,0,1,1.3,Manchester City,Premier League,MF,2023/24,29,2198,6,0,6,1.9,45,Manchester City,Premier League,MF,2024/25,30
+Mateo Retegui,1999,2216,7,1,6,5.0,Genoa,Serie A,FW,2023/24,24,2383,25,4,21,14.9,99,Atalanta,Serie A,FW,2024/25,25
+Matheus Cunha,1999,2440,12,1,11,8.7,Wolves,Premier League,"FW,MF",2023/24,24,2597,15,0,15,8.6,110,Wolves,Premier League,"MF,FW",2024/25,25
+Mathias Honsak,1996,1021,1,0,1,1.8,Darmstadt 98,Bundesliga,"FW,MF",2023/24,27,1181,5,0,5,3.3,29,Heidenheim,Bundesliga,"FW,DF",2024/25,28
+Mathias Pereira Lage,1996,1187,3,0,3,3.5,Brest,Ligue 1,"FW,MF",2023/24,27,1571,2,0,2,3.3,36,Brest,Ligue 1,"FW,MF",2024/25,28
+Mathys Tel,2005,1050,7,0,7,3.7,Bayern Munich,Bundesliga,"FW,MF",2023/24,18,1167,2,1,1,2.9000000000000004,32,Tottenham,Premier League,FW,2024/25,19
+Mathías Olivera,1997,1569,1,0,1,0.5,Napoli,Serie A,DF,2023/24,26,2370,0,0,0,1.1,16,Napoli,Serie A,DF,2024/25,27
+Matija Nastasić,1993,2258,2,0,2,1.0,Mallorca,La Liga,DF,2023/24,30,2110,1,0,1,0.1,2,Leganés,La Liga,DF,2024/25,31
+Mats Hummels,1988,1581,3,0,3,3.2,Dortmund,Bundesliga,DF,2023/24,35,915,0,0,0,0.5,8,Roma,Serie A,DF,2024/25,36
+Matt Doherty,1992,1150,1,0,1,0.8,Wolves,Premier League,"DF,MF",2023/24,31,2109,2,0,2,1.0,10,Wolves,Premier League,DF,2024/25,32
+Matteo Cancellieri,2002,1788,4,0,4,4.7,Empoli,Serie A,"FW,MF",2023/24,21,1424,3,0,3,2.7,22,Parma,Serie A,"FW,MF",2024/25,22
+Matteo Darmian,1989,2404,2,0,2,1.2,Inter,Serie A,DF,2023/24,34,1781,3,0,3,1.9,11,Inter,Serie A,DF,2024/25,35
+Matteo Gabbia,1999,1752,2,0,2,1.6,Milan,Serie A,DF,2023/24,24,2152,2,0,2,1.1,14,Milan,Serie A,DF,2024/25,25
+Matteo Politano,1993,2360,8,2,6,4.8,Napoli,Serie A,FW,2023/24,30,2804,3,0,3,3.1,56,Napoli,Serie A,"FW,MF",2024/25,31
+Matteo Ruggeri,2002,2449,0,0,0,0.5,Atalanta,Serie A,DF,2023/24,21,1751,0,0,0,0.2,3,Atalanta,Serie A,DF,2024/25,22
+Matthias Ginter,1994,1913,0,0,0,1.4,Freiburg,Bundesliga,DF,2023/24,29,2561,2,0,2,2.8,24,Freiburg,Bundesliga,DF,2024/25,30
+Matthijs de Ligt,1999,1390,2,0,2,1.7,Bayern Munich,Bundesliga,DF,2023/24,24,2123,2,0,2,2.5,18,Manchester Utd,Premier League,DF,2024/25,25
+Matthis Abline,2003,1044,5,0,5,3.8,Nantes,Ligue 1,FW,2023/24,20,2768,9,1,8,7.7,73,Nantes,Ligue 1,FW,2024/25,21
+Mattia Bani,1993,2306,2,0,2,1.2,Genoa,Serie A,DF,2023/24,30,1507,0,0,0,1.2,8,Genoa,Serie A,DF,2024/25,31
+Mattia Viti,2002,979,1,0,1,1.0,Sassuolo,Serie A,DF,2023/24,21,2572,1,0,1,0.8,11,Empoli,Serie A,DF,2024/25,22
+Mattia Zaccagni,1995,1956,6,0,6,4.7,Lazio,Serie A,"FW,MF",2023/24,28,2686,8,2,6,4.9,46,Lazio,Serie A,FW,2024/25,29
+Mattias Svanberg,1999,1715,1,0,1,3.0,Wolfsburg,Bundesliga,MF,2023/24,24,1219,3,0,3,3.6,21,Wolfsburg,Bundesliga,MF,2024/25,25
+Matty Cash,1997,2142,2,0,2,4.2,Aston Villa,Premier League,DF,2023/24,26,2070,1,0,1,0.5,13,Aston Villa,Premier League,DF,2024/25,27
+Mattéo Guendouzi,1999,2386,2,0,2,2.1,Lazio,Serie A,MF,2023/24,24,3270,1,0,1,1.4,27,Lazio,Serie A,MF,2024/25,25
+Matìas Soulé,2003,3121,11,5,6,5.7,Frosinone,Serie A,"FW,MF",2023/24,20,1781,5,0,5,3.0,42,Roma,Serie A,"MF,DF",2024/25,21
+Matúš Bero,1995,1661,1,0,1,2.9,Bochum,Bundesliga,"MF,FW",2023/24,28,2565,5,0,5,3.0,31,Bochum,Bundesliga,MF,2024/25,29
+Max Kilman,1997,3420,2,0,2,1.8,Wolves,Premier League,DF,2023/24,26,3348,0,0,0,1.6,13,West Ham,Premier League,DF,2024/25,27
+Maxence Caqueret,2000,3022,1,0,1,2.1,Lyon,Ligue 1,MF,2023/24,23,1660,2,0,2,1.5,15,Como,Serie A,MF,2024/25,24
+Maxence Lacroix,2000,2362,4,0,4,0.8,Wolfsburg,Bundesliga,DF,2023/24,23,3116,1,0,1,3.4,30,Crystal Palace,Premier League,DF,2024/25,24
+Maximilian Arnold,1994,2506,2,0,2,1.0,Wolfsburg,Bundesliga,MF,2023/24,29,2356,3,0,3,0.9,27,Wolfsburg,Bundesliga,MF,2024/25,30
+Maximilian Beier,2002,2420,16,0,16,11.4,Hoffenheim,Bundesliga,"FW,MF",2023/24,21,1591,8,0,8,7.7,42,Dortmund,Bundesliga,"FW,MF",2024/25,22
+Maximilian Eggestein,1996,2914,1,0,1,2.4,Freiburg,Bundesliga,MF,2023/24,27,2845,2,0,2,2.0,36,Freiburg,Bundesliga,MF,2024/25,28
+Maximilian Mittelstädt,1997,2103,2,0,2,0.9,Stuttgart,Bundesliga,DF,2023/24,26,2469,1,0,1,0.9,21,Stuttgart,Bundesliga,DF,2024/25,27
+Maximilian Wittek,1995,1070,3,0,3,1.3,Bochum,Bundesliga,"DF,FW",2023/24,28,2706,0,0,0,1.4,41,Bochum,Bundesliga,DF,2024/25,29
+Melvin Bard,2000,2654,1,0,1,0.5,Nice,Ligue 1,DF,2023/24,23,1938,2,0,2,2.2,23,Nice,Ligue 1,"DF,MF",2024/25,24
+Merlin Röhl,2002,1477,2,0,2,2.0,Freiburg,Bundesliga,"MF,FW",2023/24,21,965,0,0,0,0.8,12,Freiburg,Bundesliga,"MF,FW",2024/25,22
+Michael Amir Murillo,1996,997,3,0,3,0.8,Marseille,Ligue 1,DF,2023/24,27,2437,1,0,1,1.5,13,Marseille,Ligue 1,DF,2024/25,28
+Michael Olise,2001,1275,10,1,9,4.7,Crystal Palace,Premier League,"FW,MF",2023/24,22,2334,12,0,12,9.7,86,Bayern Munich,Bundesliga,"FW,MF",2024/25,23
+Micky van de Ven,2001,2339,3,0,3,0.6,Tottenham,Premier League,DF,2023/24,22,1015,0,0,0,0.6,6,Tottenham,Premier League,DF,2024/25,23
+Miguel Gutiérrez,2001,3032,2,0,2,2.8,Girona,La Liga,DF,2023/24,22,2458,1,0,1,1.6,28,Girona,La Liga,"DF,MF",2024/25,23
+Mikel Merino,1996,2482,5,0,5,3.3,Real Sociedad,La Liga,MF,2023/24,27,1586,7,0,7,5.9,38,Arsenal,Premier League,"MF,FW",2024/25,28
+Mikel Oyarzabal,1997,2156,9,2,7,7.5,Real Sociedad,La Liga,"FW,MF",2023/24,26,2250,9,4,5,6.8,39,Real Sociedad,La Liga,FW,2024/25,27
+Mikel Vesga,1993,1534,3,2,1,1.1,Athletic Club,La Liga,MF,2023/24,30,988,0,0,0,0.4,5,Athletic Club,La Liga,MF,2024/25,31
+Milan Badelj,1989,2535,1,0,1,1.4,Genoa,Serie A,MF,2023/24,34,1472,1,0,1,1.0,14,Genoa,Serie A,MF,2024/25,35
+Milan Đurić,1990,2461,9,1,8,5.2,Monza,Serie A,FW,2023/24,33,1538,5,0,5,3.1999999999999997,28,Monza,Serie A,FW,2024/25,34
+Milos Kerkez,2003,1970,0,0,0,1.2,Bournemouth,Premier League,DF,2023/24,20,3336,2,0,2,0.5,19,Bournemouth,Premier League,DF,2024/25,21
+Miloš Veljković,1995,1920,2,0,2,1.7,Werder Bremen,Bundesliga,DF,2023/24,28,1029,0,0,0,0.6,2,Werder Bremen,Bundesliga,DF,2024/25,29
+Mitchell Weiser,1994,2636,3,0,3,3.8,Werder Bremen,Bundesliga,"DF,MF",2023/24,29,2868,5,0,5,5.4,43,Werder Bremen,Bundesliga,"DF,MF",2024/25,30
+Modibo Sagnan,1999,1054,2,0,2,1.2,Montpellier,Ligue 1,DF,2023/24,24,2141,2,0,2,0.7,11,Montpellier,Ligue 1,DF,2024/25,25
+Mohamed Ali Cho,2004,1110,1,0,1,1.5,Nice,Ligue 1,FW,2023/24,19,1621,3,0,3,4.0,36,Nice,Ligue 1,"FW,MF",2024/25,20
+Mohamed Salah,1992,2534,18,5,13,15.5,Liverpool,Premier League,FW,2023/24,31,3371,29,9,20,18.2,121,Liverpool,Premier League,FW,2024/25,32
+Mohammed Kudus,2000,2484,8,0,8,5.1,West Ham,Premier League,"FW,MF",2023/24,23,2590,5,0,5,6.9,75,West Ham,Premier League,"FW,MF",2024/25,24
+Mohammed Salisu,1999,1035,0,0,0,0.2,Monaco,Ligue 1,DF,2023/24,24,1023,1,0,1,0.8,8,Monaco,Ligue 1,DF,2024/25,25
+Moisés Caicedo,2001,2866,1,0,1,0.4,Chelsea,Premier League,MF,2023/24,22,3351,1,0,1,0.8,20,Chelsea,Premier League,"MF,DF",2024/25,23
+Morgan Gibbs-White,2000,3156,5,1,4,6.1,Nott'ham Forest,Premier League,"MF,FW",2023/24,23,2803,7,0,7,6.3,61,Nott'ham Forest,Premier League,MF,2024/25,24
+Moritz Broschinski,2000,1247,2,0,2,2.4,Bochum,Bundesliga,FW,2023/24,23,1390,1,0,1,4.2,38,Bochum,Bundesliga,"FW,MF",2024/25,24
+Moritz Jenz,1999,1742,0,0,0,0.3,Wolfsburg,Bundesliga,DF,2023/24,24,1600,0,0,0,1.6,10,Mainz 05,Bundesliga,DF,2024/25,25
+Morten Frendrup,2001,3145,2,0,2,1.7,Genoa,Serie A,MF,2023/24,22,3103,2,0,2,1.6,30,Genoa,Serie A,MF,2024/25,23
+Morten Thorsby,1996,1157,2,0,2,1.8,Genoa,Serie A,MF,2023/24,27,1898,0,0,0,2.8,15,Genoa,Serie A,"MF,FW",2024/25,28
+Moses Simon,1995,1788,3,1,2,3.3,Nantes,Ligue 1,"FW,MF",2023/24,28,2609,8,4,4,2.7,40,Nantes,Ligue 1,"FW,MF",2024/25,29
+Mostafa Mohamed,1997,2002,8,3,5,5.5,Nantes,Ligue 1,FW,2023/24,26,1252,5,0,5,5.5,43,Nantes,Ligue 1,FW,2024/25,27
+Moussa Diarra,2000,1397,1,0,1,0.5,Toulouse,Ligue 1,DF,2023/24,23,1866,0,0,0,0.0,1,Alavés,La Liga,DF,2024/25,24
+Moussa Niakhate,1996,1460,1,0,1,1.1,Nott'ham Forest,Premier League,DF,2023/24,27,2726,0,0,0,0.1,2,Lyon,Ligue 1,DF,2024/25,28
+Murillo,2002,2789,0,0,0,1.8,Nott'ham Forest,Premier League,DF,2023/24,21,3188,2,0,2,1.4,25,Nott'ham Forest,Premier League,DF,2024/25,22
+Musa Al-Taamari,1997,1928,5,0,5,3.6,Montpellier,Ligue 1,FW,2023/24,26,1683,3,0,3,5.0,41,Montpellier,Ligue 1,"FW,MF",2024/25,27
+Máximo Perrone,2003,1623,0,0,0,0.2,Las Palmas,La Liga,MF,2023/24,20,1857,0,0,0,0.9,10,Como,Serie A,MF,2024/25,21
+Mërgim Vojvoda,1995,1379,0,0,0,0.4,Torino,Serie A,DF,2023/24,28,1822,1,0,1,0.6000000000000001,9,Torino,Serie A,DF,2024/25,29
+Nadiem Amiri,1996,1401,1,0,1,1.5,Mainz 05,Bundesliga,MF,2023/24,27,2473,7,2,5,3.9,60,Mainz 05,Bundesliga,MF,2024/25,28
+Nadir Zortea,1999,1407,2,0,2,0.5,Frosinone,Serie A,DF,2023/24,24,2713,6,0,6,3.1,33,Cagliari,Serie A,"DF,MF",2024/25,25
+Nahuel Molina,1998,1852,2,0,2,1.3,Atlético Madrid,La Liga,DF,2023/24,25,1590,0,0,0,0.8,9,Atlético Madrid,La Liga,DF,2024/25,26
+Nahuel Tenaglia,1996,1141,1,0,1,0.6,Alavés,La Liga,DF,2023/24,27,2922,2,0,2,2.2,27,Alavés,La Liga,DF,2024/25,28
+Natan,2001,952,0,0,0,0.4,Napoli,Serie A,DF,2023/24,22,2175,1,0,1,0.3,9,Betis,La Liga,DF,2024/25,23
+Nathan Collins,2001,2652,1,0,1,1.7,Brentford,Premier League,DF,2023/24,22,3420,2,0,2,2.5,17,Brentford,Premier League,DF,2024/25,23
+Nathan Zeze,2005,1022,0,0,0,0.3,Nantes,Ligue 1,DF,2023/24,18,1512,0,0,0,0.3,6,Nantes,Ligue 1,DF,2024/25,19
+Nayef Aguerd,1996,1857,1,0,1,1.5,West Ham,Premier League,DF,2023/24,27,1760,0,0,0,2.4,15,Real Sociedad,La Liga,DF,2024/25,28
+Neal Maupay,1996,1432,6,0,6,7.1,Brentford,Premier League,FW,2023/24,27,1042,4,0,4,4.1,19,Marseille,Ligue 1,FW,2024/25,28
+Neco Williams,2001,1637,0,0,0,0.8,Nott'ham Forest,Premier League,DF,2023/24,22,2594,1,0,1,2.3,37,Nott'ham Forest,Premier League,DF,2024/25,23
+Neil El Aynaoui,2001,1566,1,0,1,2.4,Lens,Ligue 1,MF,2023/24,22,1588,8,3,5,1.6,16,Lens,Ligue 1,MF,2024/25,23
+Nemanja Gudelj,1991,1742,1,0,1,0.8,Sevilla,La Liga,"DF,MF",2023/24,32,2493,1,1,0,0.8,22,Sevilla,La Liga,"MF,DF",2024/25,33
+Nemanja Matić,1988,2281,0,0,0,0.6,Lyon,Ligue 1,MF,2023/24,35,2010,0,0,0,0.1,2,Lyon,Ligue 1,MF,2024/25,36
+Nick Woltemade,2002,1189,2,0,2,2.4,Werder Bremen,Bundesliga,"FW,MF",2023/24,21,1622,12,2,10,8.0,46,Stuttgart,Bundesliga,"FW,MF",2024/25,22
+Nico Elvedi,1996,2482,2,0,2,1.6,Gladbach,Bundesliga,DF,2023/24,27,2135,1,0,1,2.0,12,Gladbach,Bundesliga,DF,2024/25,28
+Nico Schlotterbeck,1999,2859,2,0,2,3.0,Dortmund,Bundesliga,DF,2023/24,24,1982,0,0,0,1.3,17,Dortmund,Bundesliga,DF,2024/25,25
+Nico Williams,2002,2263,5,0,5,6.0,Athletic Club,La Liga,FW,2023/24,21,1996,5,0,5,4.2,54,Athletic Club,La Liga,FW,2024/25,22
+Nicola Zalewski,2002,968,0,0,0,0.8,Roma,Serie A,"DF,FW",2023/24,21,968,1,0,1,0.5,10,Roma,Serie A,"DF,FW",2024/25,22
+Nicolas Cozza,1999,1171,0,0,0,0.7,Nantes,Ligue 1,DF,2023/24,24,2051,1,0,1,1.4,17,Nantes,Ligue 1,"DF,MF",2024/25,25
+Nicolas Jackson,2001,2799,14,0,14,18.6,Chelsea,Premier League,FW,2023/24,22,2220,10,0,10,12.3,76,Chelsea,Premier League,FW,2024/25,23
+Nicolas Pallois,1987,1589,0,0,0,0.1,Nantes,Ligue 1,DF,2023/24,36,2017,0,0,0,0.4,3,Nantes,Ligue 1,DF,2024/25,37
+Nicolas Viola,1989,1207,5,0,5,2.6,Cagliari,Serie A,"MF,FW",2023/24,34,1267,3,0,3,2.2,31,Cagliari,Serie A,"FW,MF",2024/25,35
+Nicolás Domínguez,1998,1597,2,0,2,1.3,Nott'ham Forest,Premier League,"MF,FW",2023/24,25,1963,0,0,0,1.5,21,Nott'ham Forest,Premier League,"MF,FW",2024/25,26
+Nicolás González,1998,1913,12,1,11,8.0,Fiorentina,Serie A,FW,2023/24,25,1750,3,0,3,4.1,45,Juventus,Serie A,"FW,MF",2024/25,26
+Nicolás Tagliafico,1992,2123,3,0,3,2.6,Lyon,Ligue 1,DF,2023/24,31,1902,3,0,3,3.0,28,Lyon,Ligue 1,DF,2024/25,32
+Nicolò Barella,1997,2846,2,0,2,5.1,Inter,Serie A,MF,2023/24,26,2456,3,0,3,2.2,42,Inter,Serie A,MF,2024/25,27
+Nicolò Casale,1998,1559,0,0,0,0.9,Lazio,Serie A,DF,2023/24,25,1035,0,0,0,0.5,5,Bologna,Serie A,DF,2024/25,26
+Nicolò Rovella,2001,1318,0,0,0,0.6,Lazio,Serie A,MF,2023/24,22,2718,0,0,0,1.5,28,Lazio,Serie A,MF,2024/25,23
+Niklas Dorsch,1998,1386,0,0,0,0.7,Augsburg,Bundesliga,MF,2023/24,25,1367,2,0,2,1.0,9,Heidenheim,Bundesliga,MF,2024/25,26
+Niklas Stark,1995,1088,2,0,2,0.2,Werder Bremen,Bundesliga,DF,2023/24,28,2106,0,0,0,1.1,12,Werder Bremen,Bundesliga,DF,2024/25,29
+Niklas Süle,1995,1514,1,0,1,0.4,Dortmund,Bundesliga,DF,2023/24,28,1053,0,0,0,0.6,9,Dortmund,Bundesliga,DF,2024/25,29
+Nikola Krstović,2000,2373,7,1,6,9.2,Lecce,Serie A,FW,2023/24,23,3057,11,2,9,9.7,134,Lecce,Serie A,FW,2024/25,24
+Nikola Milenković,1997,2510,0,0,0,0.4,Fiorentina,Serie A,DF,2023/24,26,3330,5,0,5,4.0,29,Nott'ham Forest,Premier League,DF,2024/25,27
+Nikola Vlašić,1997,2608,3,0,3,2.4,Torino,Serie A,"MF,FW",2023/24,26,2117,5,2,3,1.8,30,Torino,Serie A,"MF,FW",2024/25,27
+Noni Madueke,2002,1053,5,1,4,1.7,Chelsea,Premier League,FW,2023/24,21,2033,7,0,7,9.6,80,Chelsea,Premier League,FW,2024/25,22
+Noussair Mazraoui,1997,1197,0,0,0,0.9,Bayern Munich,Bundesliga,DF,2023/24,26,2838,0,0,0,0.7,13,Manchester Utd,Premier League,DF,2024/25,27
+Nélson Semedo,1993,3084,0,0,0,1.3,Wolves,Premier League,"DF,MF",2023/24,30,2886,0,0,0,0.9,18,Wolves,Premier League,DF,2024/25,31
+Obite N'Dicka,1999,2168,0,0,0,1.0,Roma,Serie A,DF,2023/24,24,3420,0,0,0,1.0,18,Roma,Serie A,DF,2024/25,25
+Oihan Sancet,2000,1975,4,0,4,5.5,Athletic Club,La Liga,MF,2023/24,23,1620,15,3,12,7.3,47,Athletic Club,La Liga,MF,2024/25,24
+Ola Aina,1996,1692,1,0,1,0.3,Nott'ham Forest,Premier League,DF,2023/24,27,2995,2,0,2,0.6,11,Nott'ham Forest,Premier League,DF,2024/25,28
+Oliver McBurnie,1996,1280,6,2,4,5.3,Sheffield Utd,Premier League,FW,2023/24,27,1837,3,0,3,4.8,32,Las Palmas,La Liga,FW,2024/25,28
+Ollie Watkins,1995,3217,19,0,19,16.8,Aston Villa,Premier League,FW,2023/24,28,2598,16,2,14,13.8,82,Aston Villa,Premier League,FW,2024/25,29
+Omar Alderete,1996,2195,0,0,0,1.2,Getafe,La Liga,DF,2023/24,27,2971,1,0,1,1.7,38,Getafe,La Liga,DF,2024/25,28
+Omar Marmoush,1999,2301,12,2,10,10.1,Eint Frankfurt,Bundesliga,"FW,MF",2023/24,24,2623,22,2,20,12.8,124,Eint Frankfurt,Bundesliga,FW,2024/25,25
+Omar Mascarell,1993,1571,0,0,0,0.4,Mallorca,La Liga,MF,2023/24,30,1992,1,0,1,0.5,9,Mallorca,La Liga,MF,2024/25,31
+Omar Traoré,1998,2472,0,0,0,0.3,Heidenheim,Bundesliga,DF,2023/24,25,2616,0,0,0,0.5,16,Heidenheim,Bundesliga,DF,2024/25,26
+Ondrej Duda,1994,2456,1,0,1,1.4,Hellas Verona,Serie A,MF,2023/24,29,2395,1,0,1,1.0,25,Hellas Verona,Serie A,MF,2024/25,30
+Orel Mangala,1998,1961,3,0,3,1.8,Nott'ham Forest,Premier League,MF,2023/24,25,1328,1,0,1,1.2000000000000002,17,Everton,Premier League,MF,2024/25,26
+Oriol Romeu,1991,936,0,0,0,0.7,Barcelona,La Liga,MF,2023/24,32,1356,0,0,0,0.1,5,Girona,La Liga,MF,2024/25,33
+Oumar Diakité,2003,1585,5,0,5,6.2,Reims,Ligue 1,FW,2023/24,20,1628,4,0,4,4.7,26,Reims,Ligue 1,FW,2024/25,21
+Ousmane Dembélé,1997,1506,3,0,3,4.4,Paris S-G,Ligue 1,"MF,FW",2023/24,26,1730,21,1,20,15.8,96,Paris S-G,Ligue 1,FW,2024/25,27
+Oussama Targhalline,2002,1025,0,0,0,0.2,Le Havre,Ligue 1,MF,2023/24,21,990,0,0,0,0.1,5,Le Havre,Ligue 1,MF,2024/25,22
+Pablo Barrios,2003,1555,0,0,0,0.9,Atlético Madrid,La Liga,MF,2023/24,20,2330,1,0,1,1.3,29,Atlético Madrid,La Liga,MF,2024/25,21
+Pablo Fornals,1996,1574,3,0,3,2.1,Betis,La Liga,"FW,MF",2023/24,27,1827,2,0,2,1.8,23,Betis,La Liga,"MF,FW",2024/25,28
+Pablo Ibáñez,1998,1152,1,0,1,2.3,Osasuna,La Liga,MF,2023/24,25,1294,1,0,1,1.6,20,Osasuna,La Liga,MF,2024/25,26
+Pablo Maffeo,1997,1454,1,0,1,0.8,Mallorca,La Liga,DF,2023/24,26,2368,0,0,0,0.3,7,Mallorca,La Liga,DF,2024/25,27
+Pablo Marí,1993,2615,0,0,0,0.4,Monza,Serie A,DF,2023/24,30,2726,0,0,0,0.30000000000000004,7,Monza,Serie A,DF,2024/25,31
+Pablo Rosario,1997,2009,0,0,0,1.2,Nice,Ligue 1,"MF,DF",2023/24,26,1775,3,1,2,3.0,16,Nice,Ligue 1,"MF,DF",2024/25,27
+Pape Matar Sarr,2002,2069,3,0,3,3.4,Tottenham,Premier League,MF,2023/24,21,1913,3,0,3,3.7,34,Tottenham,Premier League,MF,2024/25,22
+Pascal Groß,1991,3114,4,1,3,5.7,Brighton,Premier League,"MF,DF",2023/24,32,2327,0,0,0,2.4,27,Dortmund,Bundesliga,"MF,DF",2024/25,33
+Pathé Ciss,1994,1664,1,0,1,1.5,Rayo Vallecano,La Liga,MF,2023/24,29,2140,4,0,4,1.7,21,Rayo Vallecano,La Liga,"MF,DF",2024/25,30
+Patrick Ciurria,1995,1598,0,0,0,1.5,Monza,Serie A,"DF,MF",2023/24,28,1111,1,0,1,0.8,11,Monza,Serie A,"MF,DF",2024/25,29
+Patrick Dorgu,2004,1564,2,0,2,2.0,Lecce,Serie A,"DF,MF",2023/24,19,2682,3,0,3,3.6999999999999997,46,Lecce,Serie A,"DF,FW",2024/25,20
+Patrick Mainka,1994,3060,2,0,2,3.2,Heidenheim,Bundesliga,DF,2023/24,29,3060,1,0,1,1.9,25,Heidenheim,Bundesliga,DF,2024/25,30
+Patrick Osterhage,2000,1861,2,0,2,1.4,Bochum,Bundesliga,MF,2023/24,23,2267,1,0,1,1.7,21,Freiburg,Bundesliga,MF,2024/25,24
+Patrik Schick,1996,1063,7,1,6,5.3,Leverkusen,Bundesliga,FW,2023/24,27,1684,21,1,20,11.9,68,Leverkusen,Bundesliga,FW,2024/25,28
+Pau Cubarsí,2007,1558,0,0,0,0.1,Barcelona,La Liga,DF,2023/24,16,2618,0,0,0,0.8,8,Barcelona,La Liga,DF,2024/25,17
+Pau Torres,1997,2464,2,0,2,1.0,Aston Villa,Premier League,DF,2023/24,26,2020,0,0,0,0.5,8,Aston Villa,Premier League,DF,2024/25,27
+Paulo Dybala,1993,1959,13,7,6,5.1,Roma,Serie A,"FW,MF",2023/24,30,1417,6,3,3,4.0,47,Roma,Serie A,"FW,MF",2024/25,31
+Pavel Kadeřábek,1992,2412,3,0,3,2.5,Hoffenheim,Bundesliga,"DF,FW",2023/24,31,1576,2,0,2,0.8,14,Hoffenheim,Bundesliga,DF,2024/25,32
+Paweł Dawidowicz,1995,2143,0,0,0,0.5,Hellas Verona,Serie A,DF,2023/24,28,1845,0,0,0,0.3,4,Hellas Verona,Serie A,"DF,MF",2024/25,29
+Pedri,2002,1476,4,0,4,3.1,Barcelona,La Liga,"MF,FW",2023/24,21,2879,4,0,4,2.2,25,Barcelona,La Liga,MF,2024/25,22
+Pedro Chirivella,1997,2594,1,0,1,1.5,Nantes,Ligue 1,MF,2023/24,26,2348,0,0,0,0.5,8,Nantes,Ligue 1,MF,2024/25,27
+Pedro Neto,2000,1516,2,0,2,3.5,Wolves,Premier League,"FW,MF",2023/24,23,2269,4,0,4,3.5,59,Chelsea,Premier League,FW,2024/25,24
+Pedro Porro,1999,3089,3,0,3,2.9,Tottenham,Premier League,DF,2023/24,24,2610,2,0,2,1.6,39,Tottenham,Premier League,DF,2024/25,25
+Pep Chavarría,1998,1167,1,0,1,1.0,Rayo Vallecano,La Liga,"DF,MF",2023/24,25,2585,0,0,0,1.2,11,Rayo Vallecano,La Liga,"DF,FW",2024/25,26
+Pervis Estupiñán,1998,1243,2,0,2,1.0,Brighton,Premier League,DF,2023/24,25,2402,1,0,1,1.2,28,Brighton,Premier League,DF,2024/25,26
+Phil Foden,2000,2857,19,0,19,10.3,Manchester City,Premier League,"FW,MF",2023/24,23,1777,7,0,7,5.2,54,Manchester City,Premier League,"MF,FW",2024/25,24
+Philipp Hofmann,1993,1571,4,0,4,4.8,Bochum,Bundesliga,FW,2023/24,30,2277,3,0,3,5.5,54,Bochum,Bundesliga,FW,2024/25,31
+Philipp Lienhart,1996,1265,1,0,1,1.1,Freiburg,Bundesliga,DF,2023/24,27,2770,1,0,1,0.5,8,Freiburg,Bundesliga,DF,2024/25,28
+Phillip Tietz,1997,2382,8,0,8,8.2,Augsburg,Bundesliga,FW,2023/24,26,1686,7,1,6,5.3,51,Augsburg,Bundesliga,FW,2024/25,27
+Phillipp Mwene,1994,1996,1,0,1,1.4,Mainz 05,Bundesliga,DF,2023/24,29,2607,1,0,1,1.5,21,Mainz 05,Bundesliga,DF,2024/25,30
+Piero Hincapié,2002,1484,1,0,1,1.9,Leverkusen,Bundesliga,DF,2023/24,21,2670,2,0,2,2.9,22,Leverkusen,Bundesliga,DF,2024/25,22
+Pierre Højbjerg,1995,1311,0,0,0,0.7,Tottenham,Premier League,MF,2023/24,28,2664,2,0,2,3.3,33,Marseille,Ligue 1,MF,2024/25,29
+Pierre Lees-Melou,1993,2517,4,0,4,2.4,Brest,Ligue 1,MF,2023/24,30,1526,2,0,2,1.3,22,Brest,Ligue 1,MF,2024/25,31
+Piotr Zieliński,1994,1924,3,1,2,1.8,Napoli,Serie A,MF,2023/24,29,980,2,2,0,1.1,15,Inter,Serie A,MF,2024/25,30
+Pontus Almqvist,1999,2107,2,0,2,2.3,Lecce,Serie A,"FW,MF",2023/24,24,1112,1,0,1,2.1,26,Parma,Serie A,"FW,MF",2024/25,25
+Przemysław Frankowski,1995,2192,3,1,2,2.1,Lens,Ligue 1,DF,2023/24,28,1387,4,2,2,0.7,14,Lens,Ligue 1,DF,2024/25,29
+Quentin Merlin,2002,1986,0,0,0,0.7999999999999999,Nantes,Ligue 1,DF,2023/24,21,1589,1,0,1,2.1,26,Marseille,Ligue 1,DF,2024/25,22
+Radu Drăgușin,2002,2139,2,0,2,1.1,Genoa,Serie A,DF,2023/24,21,1252,0,0,0,0.1,5,Tottenham,Premier League,DF,2024/25,22
+Rafael Leão,1999,2512,9,0,9,10.0,Milan,Serie A,FW,2023/24,24,2323,8,0,8,7.6,66,Milan,Serie A,FW,2024/25,25
+Ramy Bensebaini,1995,1033,0,0,0,1.7,Dortmund,Bundesliga,DF,2023/24,28,2022,1,0,1,1.3,20,Dortmund,Bundesliga,DF,2024/25,29
+Randal Kolo Muani,1998,1421,7,0,7,7.3999999999999995,Paris S-G,Ligue 1,"FW,MF",2023/24,25,1518,10,2,8,7.8,40,Juventus,Serie A,FW,2024/25,26
+Rani Khedira,1994,1343,0,0,0,0.4,Union Berlin,Bundesliga,MF,2023/24,29,2723,1,0,1,1.4,14,Union Berlin,Bundesliga,MF,2024/25,30
+Raoul Bellanova,2000,3046,1,0,1,2.0,Torino,Serie A,DF,2023/24,23,2489,0,0,0,1.1,19,Atalanta,Serie A,DF,2024/25,24
+Raphaël Guerreiro,1993,1191,3,0,3,2.4,Bayern Munich,Bundesliga,"DF,MF",2023/24,30,1572,4,0,4,2.9,21,Bayern Munich,Bundesliga,"DF,MF",2024/25,31
+Raphinha,1996,1368,6,1,5,6.6,Barcelona,La Liga,"FW,MF",2023/24,27,2839,18,2,16,17.6,112,Barcelona,La Liga,"FW,MF",2024/25,28
+Rasmus Højlund,2003,2158,10,0,10,7.6,Manchester Utd,Premier League,FW,2023/24,20,2004,4,0,4,5.3,32,Manchester Utd,Premier League,FW,2024/25,21
+Rasmus Kristensen,1997,1744,1,0,1,0.5,Roma,Serie A,DF,2023/24,26,2513,5,0,5,2.5,24,Eint Frankfurt,Bundesliga,DF,2024/25,27
+Rayan Aït-Nouri,2001,2329,2,0,2,3.3,Wolves,Premier League,"DF,MF",2023/24,22,3109,4,0,4,2.7,36,Wolves,Premier League,DF,2024/25,23
+Rayan Cherki,2003,1719,1,0,1,5.2,Lyon,Ligue 1,"MF,FW",2023/24,20,2041,8,0,8,5.0,45,Lyon,Ligue 1,"FW,MF",2024/25,21
+Raúl Albiol,1985,2031,0,0,0,0.4,Villarreal,La Liga,DF,2023/24,38,1188,0,0,0,0.1,2,Villarreal,La Liga,DF,2024/25,39
+Raúl Jiménez,1991,1395,7,0,7,5.2,Fulham,Premier League,FW,2023/24,32,2494,12,3,9,9.6,93,Fulham,Premier League,FW,2024/25,33
+Remo Freuler,1992,2624,1,0,1,1.2,Bologna,Serie A,MF,2023/24,31,3204,1,0,1,1.3,17,Bologna,Serie A,MF,2024/25,32
+Renato Tapia,1995,1337,0,0,0,1.0,Celta Vigo,La Liga,"MF,DF",2023/24,28,2424,1,0,1,0.6,14,Leganés,La Liga,"MF,DF",2024/25,29
+Ricardo Rodríguez,1992,2772,1,0,1,0.3,Torino,Serie A,DF,2023/24,31,1274,0,0,0,0.2,5,Betis,La Liga,DF,2024/25,32
+Riccardo Calafiori,2002,2349,2,0,2,1.4,Bologna,Serie A,DF,2023/24,21,983,2,0,2,0.9,10,Arsenal,Premier League,DF,2024/25,22
+Riccardo Orsolini,1997,1792,10,2,8,5.0,Bologna,Serie A,"FW,MF",2023/24,26,1878,15,3,12,7.8,72,Bologna,Serie A,FW,2024/25,27
+Riccardo Sottil,1999,1103,2,0,2,2.6,Fiorentina,Serie A,FW,2023/24,24,956,1,0,1,1.1,24,Fiorentina,Serie A,"FW,MF",2024/25,25
+Ridle Baku,1998,2013,1,0,1,1.8,Wolfsburg,Bundesliga,"DF,MF",2023/24,25,2445,4,0,4,2.9,35,RB Leipzig,Bundesliga,"DF,MF",2024/25,26
+Ritsu Doan,1998,2246,7,0,7,5.0,Freiburg,Bundesliga,"DF,MF",2023/24,25,2862,10,0,10,6.6,61,Freiburg,Bundesliga,"FW,MF",2024/25,26
+Robert Andrich,1994,1690,4,0,4,1.7,Leverkusen,Bundesliga,"MF,DF",2023/24,29,1598,2,0,2,1.3,21,Leverkusen,Bundesliga,"MF,DF",2024/25,30
+Robert Lewandowski,1988,2750,19,4,15,15.0,Barcelona,La Liga,FW,2023/24,35,2667,27,3,24,24.0,111,Barcelona,La Liga,FW,2024/25,36
+Roberto Navarro,2002,1888,1,0,1,2.1,Cádiz,La Liga,"MF,FW",2023/24,21,1278,1,0,1,2.0,18,Mallorca,La Liga,"MF,FW",2024/25,22
+Roberto Piccoli,2001,1417,5,1,4,5.699999999999999,Lecce,Serie A,FW,2023/24,22,3127,10,1,9,12.0,97,Cagliari,Serie A,FW,2024/25,23
+Robin Gosens,1994,2283,6,0,6,2.1,Union Berlin,Bundesliga,"DF,MF",2023/24,29,2524,5,0,5,1.8,24,Fiorentina,Serie A,DF,2024/25,30
+Robin Hack,1998,1348,10,0,10,3.9,Gladbach,Bundesliga,"FW,MF",2023/24,25,2172,4,0,4,5.4,59,Gladbach,Bundesliga,"FW,MF",2024/25,26
+Robin Koch,1996,2738,2,0,2,3.1,Eint Frankfurt,Bundesliga,DF,2023/24,27,2586,3,0,3,1.7,15,Eint Frankfurt,Bundesliga,DF,2024/25,28
+Robin Le Normand,1996,2469,2,0,2,1.0,Real Sociedad,La Liga,DF,2023/24,27,2151,1,0,1,1.5,11,Atlético Madrid,La Liga,DF,2024/25,28
+Rocco Reitz,2002,2136,6,0,6,3.7,Gladbach,Bundesliga,MF,2023/24,21,1830,2,0,2,1.7,23,Gladbach,Bundesliga,MF,2024/25,22
+Rodrigo Bentancur,1997,1005,1,0,1,1.9,Tottenham,Premier League,MF,2023/24,26,1645,2,0,2,1.3,22,Tottenham,Premier League,MF,2024/25,27
+Rodrigo De Paul,1994,2075,3,0,3,1.8,Atlético Madrid,La Liga,MF,2023/24,29,2106,3,0,3,1.3,19,Atlético Madrid,La Liga,MF,2024/25,30
+Rodrigo Muniz,2001,1593,9,0,9,8.7,Fulham,Premier League,FW,2023/24,22,964,8,0,8,5.8,39,Fulham,Premier League,FW,2024/25,23
+Rodrygo,2001,2380,10,0,10,10.9,Real Madrid,La Liga,FW,2023/24,22,1928,6,0,6,3.9,54,Real Madrid,La Liga,"FW,MF",2024/25,23
+Rolando Mandragora,1997,1588,3,0,3,3.5,Fiorentina,Serie A,MF,2023/24,26,1856,4,1,3,1.9,37,Fiorentina,Serie A,MF,2024/25,27
+Romain Del Castillo,1996,2497,8,3,5,2.9,Brest,Ligue 1,FW,2023/24,27,1259,6,3,3,1.5,17,Brest,Ligue 1,FW,2024/25,28
+Romano Schmid,2000,2601,4,0,4,5.2,Werder Bremen,Bundesliga,"MF,FW",2023/24,23,2834,5,1,4,3.5,47,Werder Bremen,Bundesliga,MF,2024/25,24
+Romelu Lukaku,1993,2641,13,0,13,9.0,Roma,Serie A,FW,2023/24,30,2843,14,3,11,9.8,60,Napoli,Serie A,FW,2024/25,31
+Ruben Aguilar,1993,1922,1,0,1,1.4,Lens,Ligue 1,DF,2023/24,30,1124,1,0,1,0.8,11,Lens,Ligue 1,"DF,MF",2024/25,31
+Ruben Loftus-Cheek,1996,2068,6,0,6,3.7,Milan,Serie A,MF,2023/24,27,1037,0,0,0,0.7,9,Milan,Serie A,MF,2024/25,28
+Ruben Vargas,1998,1962,4,0,4,3.9,Augsburg,Bundesliga,"MF,FW",2023/24,25,976,2,0,2,2.7,26,Sevilla,La Liga,"FW,MF",2024/25,26
+Rubén García,1993,1547,3,0,3,2.3,Osasuna,La Liga,"FW,MF",2023/24,30,2413,5,0,5,3.2,27,Osasuna,La Liga,"FW,MF",2024/25,31
+Ryan Christie,1995,2907,0,0,0,2.3,Bournemouth,Premier League,MF,2023/24,28,2117,2,0,2,1.8,33,Bournemouth,Premier League,MF,2024/25,29
+Ryan Gravenberch,2002,1131,1,0,1,2.0,Liverpool,Premier League,MF,2023/24,21,3160,0,0,0,1.1,20,Liverpool,Premier League,MF,2024/25,22
+Ryan Yates,1997,1992,1,0,1,2.6,Nott'ham Forest,Premier League,MF,2023/24,26,1915,2,0,2,2.3,33,Nott'ham Forest,Premier League,MF,2024/25,27
+Rémy Cabella,1990,1477,2,0,2,5.2,Lille,Ligue 1,"FW,MF",2023/24,33,1011,1,0,1,4.0,30,Lille,Ligue 1,"FW,MF",2024/25,34
+Rúben Dias,1997,2559,0,0,0,1.4,Manchester City,Premier League,DF,2023/24,26,2271,0,0,0,1.5,21,Manchester City,Premier League,DF,2024/25,27
+Răzvan Marin,1996,1818,0,0,0,1.1,Empoli,Serie A,MF,2023/24,27,1406,3,2,1,0.8,21,Cagliari,Serie A,MF,2024/25,28
+Sael Kumbedi,2005,924,0,0,0,0.2,Lyon,Ligue 1,DF,2023/24,18,951,0,0,0,0.3,4,Lyon,Ligue 1,DF,2024/25,19
+Sam Beukema,1998,2547,1,0,1,1.9,Bologna,Serie A,DF,2023/24,25,3012,0,0,0,1.5,15,Bologna,Serie A,DF,2024/25,26
+Samu Costa,2000,2303,1,0,1,1.1,Mallorca,La Liga,MF,2023/24,23,2649,0,0,0,1.8,30,Mallorca,La Liga,MF,2024/25,24
+Samuel Chukwueze,1999,1017,1,0,1,1.7,Milan,Serie A,FW,2023/24,24,925,3,0,3,2.7,32,Milan,Serie A,"FW,MF",2024/25,25
+Samuel Lino,1999,2080,4,0,4,5.6,Atlético Madrid,La Liga,"DF,MF",2023/24,24,1552,3,0,3,6.0,45,Atlético Madrid,La Liga,"MF,DF",2024/25,25
+Samuele Birindelli,1999,2013,0,0,0,1.1,Monza,Serie A,DF,2023/24,24,1468,3,0,3,2.1,16,Monza,Serie A,"DF,MF",2024/25,25
+Samuele Ricci,2001,2395,1,0,1,1.3,Torino,Serie A,MF,2023/24,22,2825,1,0,1,1.3,22,Torino,Serie A,MF,2024/25,23
+Sander Berge,1998,3005,1,0,1,1.9,Burnley,Premier League,MF,2023/24,25,2224,0,0,0,0.4,3,Fulham,Premier League,MF,2024/25,26
+Sandi Lovrić,1998,1987,1,0,1,3.5,Udinese,Serie A,MF,2023/24,25,2308,2,0,2,2.6,49,Udinese,Serie A,MF,2024/25,26
+Sandro Ramírez,1995,1808,1,0,1,3.0,Las Palmas,La Liga,FW,2023/24,28,2034,9,1,8,3.3,51,Las Palmas,La Liga,"FW,MF",2024/25,29
+Santi Comesaña,1996,1653,2,0,2,1.9,Villarreal,La Liga,MF,2023/24,27,2560,4,0,4,4.6,39,Villarreal,La Liga,MF,2024/25,28
+Saúl Coco,1999,2295,1,0,1,1.1,Las Palmas,La Liga,DF,2023/24,24,2845,2,0,2,1.2,20,Torino,Serie A,DF,2024/25,25
+Saúl Ñíguez,1994,1374,1,0,1,1.5,Atlético Madrid,La Liga,MF,2023/24,29,1553,1,0,1,2.8,42,Sevilla,La Liga,MF,2024/25,30
+Saša Lukić,1996,1122,1,0,1,1.6,Fulham,Premier League,MF,2023/24,27,2344,0,0,0,1.2,18,Fulham,Premier League,MF,2024/25,28
+Scott McTominay,1996,1901,7,0,7,5.7,Manchester Utd,Premier League,"MF,FW",2023/24,27,2957,12,0,12,7.5,77,Napoli,Serie A,MF,2024/25,28
+Sead Kolašinac,1993,2178,1,0,1,1.3,Atalanta,Serie A,DF,2023/24,30,1903,0,0,0,0.8,10,Atalanta,Serie A,DF,2024/25,31
+Sebastian Walukiewicz,2000,2055,0,0,0,0.1,Empoli,Serie A,DF,2023/24,23,1841,0,0,0,0.4,6,Torino,Serie A,DF,2024/25,24
+Sebastiano Luperto,1996,3406,1,0,1,1.7,Empoli,Serie A,DF,2023/24,27,3240,1,0,1,2.2,21,Cagliari,Serie A,DF,2024/25,28
+Senne Lynen,1999,1797,0,0,0,0.4,Werder Bremen,Bundesliga,MF,2023/24,24,2733,0,0,0,1.1,24,Werder Bremen,Bundesliga,MF,2024/25,25
+Sepp van den Berg,2001,2839,3,0,3,2.7,Mainz 05,Bundesliga,DF,2023/24,22,2586,0,0,0,2.0,20,Brentford,Premier League,DF,2024/25,23
+Sergi Cardona,1999,2814,1,0,1,2.7,Las Palmas,La Liga,DF,2023/24,24,2945,1,0,1,2.4,20,Villarreal,La Liga,DF,2024/25,25
+Sergi Darder,1993,2157,2,0,2,2.2,Mallorca,La Liga,MF,2023/24,30,2744,2,0,2,2.1,36,Mallorca,La Liga,"MF,FW",2024/25,31
+Sergio Akieme,1997,2493,4,0,4,2.5999999999999996,Almería,La Liga,DF,2023/24,26,2523,2,0,2,1.5,26,Reims,Ligue 1,DF,2024/25,27
+Sergio Camello,2001,1661,3,0,3,4.5,Rayo Vallecano,La Liga,FW,2023/24,22,1134,3,0,3,4.1,32,Rayo Vallecano,La Liga,FW,2024/25,23
+Serhou Guirassy,1996,2208,28,4,24,17.6,Stuttgart,Bundesliga,FW,2023/24,27,2598,21,3,18,19.6,86,Dortmund,Bundesliga,FW,2024/25,28
+Sheraldo Becker,1995,1416,2,0,2,2.2,Real Sociedad,La Liga,"FW,MF",2023/24,28,995,2,0,2,2.0,22,Real Sociedad,La Liga,"FW,MF",2024/25,29
+Simon Adingra,2002,2222,6,0,6,4.3,Brighton,Premier League,FW,2023/24,21,1097,2,0,2,2.5,33,Brighton,Premier League,"FW,MF",2024/25,22
+Son Heung-min,1992,2934,17,2,15,10.4,Tottenham,Premier League,FW,2023/24,31,2110,7,1,6,5.7,55,Tottenham,Premier League,FW,2024/25,32
+Soungoutou Magassa,2003,1346,0,0,0,0.6,Monaco,Ligue 1,"DF,MF",2023/24,20,1025,0,0,0,0.5,8,Monaco,Ligue 1,MF,2024/25,21
+Stanislav Lobotka,1994,3282,0,0,0,0.6,Napoli,Serie A,MF,2023/24,29,2636,0,0,0,0.3,7,Napoli,Serie A,MF,2024/25,30
+Stefan Posch,1997,2409,1,0,1,1.2,Bologna,Serie A,DF,2023/24,26,1101,0,0,0,0.5,5,Bologna,Serie A,DF,2024/25,27
+Stefan de Vrij,1992,1586,1,0,1,0.6,Inter,Serie A,DF,2023/24,31,1636,3,0,3,1.1,13,Inter,Serie A,DF,2024/25,32
+Stefano Sabelli,1993,2429,0,0,0,0.8,Genoa,Serie A,DF,2023/24,30,2058,0,0,0,0.1,6,Genoa,Serie A,DF,2024/25,31
+Stephan El Shaarawy,1992,1738,3,0,3,2.5,Roma,Serie A,"FW,DF",2023/24,31,1098,3,0,3,2.7,28,Roma,Serie A,"DF,MF",2024/25,32
+Suat Serdar,1997,1659,0,0,0,1.0,Hellas Verona,Serie A,MF,2023/24,26,1376,2,0,2,1.9,30,Hellas Verona,Serie A,MF,2024/25,27
+Sávio,2004,2976,9,0,9,6.1,Girona,La Liga,"FW,MF",2023/24,19,1766,1,0,1,5.0,55,Manchester City,Premier League,"FW,MF",2024/25,20
+Takefusa Kubo,2001,2150,7,0,7,3.5,Real Sociedad,La Liga,"FW,MF",2023/24,22,2372,5,0,5,3.6,43,Real Sociedad,La Liga,"MF,FW",2024/25,23
+Takuma Asano,1994,1986,6,0,6,7.9,Bochum,Bundesliga,"FW,MF",2023/24,29,1054,2,0,2,2.7,28,Mallorca,La Liga,"FW,MF",2024/25,30
+Takumi Minamino,1995,2117,9,0,9,5.9,Monaco,Ligue 1,MF,2023/24,28,2231,6,0,6,8.9,57,Monaco,Ligue 1,"MF,FW",2024/25,29
+Teun Koopmeiners,1998,2627,12,2,10,5.0,Atalanta,Serie A,MF,2023/24,25,1994,3,0,3,3.9,42,Juventus,Serie A,"MF,FW",2024/25,26
+Theo Hernández,1997,2791,5,1,4,3.4,Milan,Serie A,DF,2023/24,26,2696,4,0,4,1.9,43,Milan,Serie A,DF,2024/25,27
+Thijs Dallinga,2000,2510,14,1,13,11.8,Toulouse,Ligue 1,FW,2023/24,23,1154,3,0,3,4.3,31,Bologna,Serie A,FW,2024/25,24
+Thilo Kehrer,1996,1345,1,0,1,0.7,Monaco,Ligue 1,DF,2023/24,27,2383,4,0,4,1.5,12,Monaco,Ligue 1,DF,2024/25,28
+Thomas Kristensen,2002,2096,0,0,0,1.1,Udinese,Serie A,DF,2023/24,21,1754,1,0,1,0.9,4,Udinese,Serie A,DF,2024/25,22
+Thomas Müller,1989,1654,5,0,5,5.7,Bayern Munich,Bundesliga,"MF,FW",2023/24,34,1225,1,0,1,3.8,30,Bayern Munich,Bundesliga,"MF,FW",2024/25,35
+Tiago Tomás,2002,1032,1,0,1,2.7,Wolfsburg,Bundesliga,"FW,MF",2023/24,21,1884,6,0,6,5.4,42,Wolfsburg,Bundesliga,"FW,MF",2024/25,22
+Tijjani Reijnders,1998,2820,3,0,3,3.2,Milan,Serie A,MF,2023/24,25,3128,10,0,10,7.5,77,Milan,Serie A,MF,2024/25,26
+Tim Kleindienst,1995,2869,12,2,10,12.3,Heidenheim,Bundesliga,FW,2023/24,28,2737,16,1,15,11.9,73,Gladbach,Bundesliga,FW,2024/25,29
+Tim Siersleben,2000,910,0,0,0,0.2,Heidenheim,Bundesliga,DF,2023/24,23,1182,0,0,0,0.6,4,Heidenheim,Bundesliga,DF,2024/25,24
+Tim Skarke,1996,2404,8,0,8,3.6,Darmstadt 98,Bundesliga,"FW,DF",2023/24,27,1164,0,0,0,2.1,20,Union Berlin,Bundesliga,"FW,MF",2024/25,28
+Timothy Castagne,1995,2634,1,0,1,1.6,Fulham,Premier League,DF,2023/24,28,1649,0,0,0,0.4,8,Fulham,Premier League,DF,2024/25,29
+Timothy Weah,2000,1258,0,0,0,1.5,Juventus,Serie A,"DF,FW",2023/24,23,1638,5,0,5,3.4,21,Juventus,Serie A,"DF,FW",2024/25,24
+Tom Krauß,2001,1346,1,0,1,0.8,Mainz 05,Bundesliga,MF,2023/24,22,1077,0,0,0,0.4,11,Bochum,Bundesliga,MF,2024/25,23
+Tommaso Augello,1994,2418,1,0,1,0.5,Cagliari,Serie A,DF,2023/24,29,2713,0,0,0,0.3,8,Cagliari,Serie A,DF,2024/25,30
+Tomáš Souček,1995,2870,7,0,7,6.7,West Ham,Premier League,MF,2023/24,28,2567,9,0,9,6.7,55,West Ham,Premier League,MF,2024/25,29
+Tomáš Suslov,2002,2092,3,1,2,2.6,Hellas Verona,Serie A,"MF,FW",2023/24,21,2080,0,0,0,1.6,32,Hellas Verona,Serie A,"MF,FW",2024/25,22
+Tosin Adarabioyo,1997,1617,2,0,2,0.7,Fulham,Premier League,DF,2023/24,26,1409,1,0,1,0.9,13,Chelsea,Premier League,DF,2024/25,27
+Toti Gomes,1999,2772,1,0,1,1.6,Wolves,Premier League,DF,2023/24,24,2614,0,0,0,0.7,7,Wolves,Premier League,DF,2024/25,25
+Trent Alexander-Arnold,1998,2155,3,0,3,2.3,Liverpool,Premier League,DF,2023/24,25,2365,3,0,3,1.9,45,Liverpool,Premier League,DF,2024/25,26
+Trevoh Chalobah,1999,952,1,0,1,0.2,Chelsea,Premier League,DF,2023/24,24,1970,3,0,3,2.0,18,Crystal Palace,Premier League,DF,2024/25,25
+Tuta,1999,2600,1,0,1,1.4,Eint Frankfurt,Bundesliga,DF,2023/24,24,2274,2,0,2,1.1,13,Eint Frankfurt,Bundesliga,"DF,MF",2024/25,25
+Tyrick Mitchell,1999,3204,2,0,2,1.6,Crystal Palace,Premier League,"DF,MF",2023/24,24,3092,0,0,0,1.3,12,Crystal Palace,Premier League,DF,2024/25,25
+Téji Savanier,1991,2765,9,7,2,3.6,Montpellier,Ligue 1,MF,2023/24,32,2363,2,2,0,2.3,45,Montpellier,Ligue 1,MF,2024/25,33
+Ulisses Garcia,1996,906,0,0,0,0.5,Marseille,Ligue 1,DF,2023/24,27,930,2,0,2,1.5,8,Marseille,Ligue 1,DF,2024/25,28
+Umar Sadiq,1997,1077,3,0,3,3.6,Real Sociedad,La Liga,FW,2023/24,26,1052,5,0,5,3.6,25,Valencia,La Liga,FW,2024/25,27
+Unai López,1995,2108,1,0,1,1.1,Rayo Vallecano,La Liga,MF,2023/24,28,1707,3,0,3,1.6,26,Rayo Vallecano,La Liga,MF,2024/25,29
+Valentin Gendrey,2000,3044,2,0,2,1.6,Lecce,Serie A,DF,2023/24,23,1594,1,0,1,1.3,12,Hoffenheim,Bundesliga,DF,2024/25,24
+Valentino Lazaro,1996,1994,0,0,0,1.7,Torino,Serie A,"DF,MF",2023/24,27,2307,0,0,0,1.0,16,Torino,Serie A,"DF,FW",2024/25,28
+Valentino Livramento,2002,1314,1,0,1,0.4,Newcastle Utd,Premier League,DF,2023/24,21,2840,0,0,0,0.3,6,Newcastle Utd,Premier League,DF,2024/25,22
+Valentín Castellanos,1998,1682,4,0,4,7.3,Lazio,Serie A,FW,2023/24,25,2384,10,2,8,11.3,105,Lazio,Serie A,FW,2024/25,26
+Vanderson,2001,1641,3,0,3,2.1,Monaco,Ligue 1,DF,2023/24,22,2064,1,0,1,2.2,21,Monaco,Ligue 1,DF,2024/25,23
+Vedat Muriqi,1994,2327,7,1,6,8.0,Mallorca,La Liga,FW,2023/24,29,2058,7,2,5,7.3,52,Mallorca,La Liga,FW,2024/25,30
+Victor Bernth Kristiansen,2002,2307,0,0,0,0.3,Bologna,Serie A,DF,2023/24,21,2482,0,0,0,0.3,3,Leicester City,Premier League,DF,2024/25,22
+Victor Boniface,2000,1546,14,4,10,12.3,Leverkusen,Bundesliga,FW,2023/24,23,1008,8,0,8,7.1,50,Leverkusen,Bundesliga,FW,2024/25,24
+Viktor Tsyhankov,1997,2052,8,0,8,6.2,Girona,La Liga,"MF,FW",2023/24,26,1913,2,0,2,2.8,35,Girona,La Liga,"FW,MF",2024/25,27
+Vincent Sierro,1995,2261,6,4,2,1.9,Toulouse,Ligue 1,MF,2023/24,28,2402,5,2,3,2.7,30,Toulouse,Ligue 1,MF,2024/25,29
+Vincenzo Grifo,1993,2325,8,6,2,3.0,Freiburg,Bundesliga,"MF,FW",2023/24,30,2432,8,0,8,5.6,63,Freiburg,Bundesliga,"FW,MF",2024/25,31
+Vinicius Júnior,2000,1864,15,1,14,12.3,Real Madrid,La Liga,FW,2023/24,23,2253,11,2,9,8.2,78,Real Madrid,La Liga,FW,2024/25,24
+Virgil van Dijk,1991,3177,2,0,2,2.8,Liverpool,Premier League,DF,2023/24,32,3330,3,0,3,2.2,27,Liverpool,Premier League,DF,2024/25,33
+Vitaliy Mykolenko,1999,2469,2,0,2,1.5,Everton,Premier League,DF,2023/24,24,3082,1,0,1,0.5,14,Everton,Premier League,DF,2024/25,25
+Vitaly Janelt,1998,3054,1,0,1,1.8,Brentford,Premier League,"MF,DF",2023/24,25,2254,1,0,1,0.8,14,Brentford,Premier League,MF,2024/25,26
+Vladimír Coufal,1992,3132,0,0,0,0.3,West Ham,Premier League,DF,2023/24,31,1067,0,0,0,0.3,7,West Ham,Premier League,DF,2024/25,32
+Wahbi Khazri,1991,1131,1,0,1,3.3,Montpellier,Ligue 1,FW,2023/24,32,1118,1,0,1,2.3,36,Montpellier,Ligue 1,"FW,MF",2024/25,33
+Waldemar Anton,1996,2886,0,0,0,1.7,Stuttgart,Bundesliga,DF,2023/24,27,1949,2,0,2,1.7,19,Dortmund,Bundesliga,DF,2024/25,28
+Waren Kamanzi,2000,1187,0,0,0,0.8,Toulouse,Ligue 1,"DF,FW",2023/24,23,1022,1,0,1,1.3,7,Toulouse,Ligue 1,"DF,MF",2024/25,24
+Warren Bondo,2003,1475,1,0,1,0.9,Monza,Serie A,MF,2023/24,20,1780,0,0,0,0.4,14,Monza,Serie A,MF,2024/25,21
+Warren Zaïre-Emery,2006,1962,2,0,2,1.4,Paris S-G,Ligue 1,"MF,DF",2023/24,17,2050,1,0,1,1.7,17,Paris S-G,Ligue 1,"MF,DF",2024/25,18
+Wesley Saïd,1995,1020,7,0,7,5.7,Lens,Ligue 1,"FW,MF",2023/24,28,905,3,0,3,3.2,17,Lens,Ligue 1,FW,2024/25,29
+Weston McKennie,1998,2594,0,0,0,3.0,Juventus,Serie A,"MF,DF",2023/24,25,2310,2,0,2,2.9,22,Juventus,Serie A,"MF,DF",2024/25,26
+Wilfried Singo,2000,2187,1,0,1,0.8,Monaco,Ligue 1,DF,2023/24,23,2096,1,0,1,1.9,17,Monaco,Ligue 1,DF,2024/25,24
+Will Hughes,1995,1891,0,0,0,0.3,Crystal Palace,Premier League,MF,2023/24,28,2108,0,0,0,1.1,22,Crystal Palace,Premier League,MF,2024/25,29
+Willi Orban,1992,1582,0,0,0,0.4,RB Leipzig,Bundesliga,DF,2023/24,31,2222,5,0,5,4.0,22,RB Leipzig,Bundesliga,DF,2024/25,32
+William Saliba,2001,3420,2,0,2,1.6,Arsenal,Premier League,DF,2023/24,22,3039,2,0,2,2.3,6,Arsenal,Premier League,DF,2024/25,23
+Willian Pacho,2001,2970,0,0,0,1.2,Eint Frankfurt,Bundesliga,DF,2023/24,22,2132,0,0,0,0.3,4,Paris S-G,Ligue 1,DF,2024/25,23
+Xavi Simons,2003,2653,8,1,7,6.7,RB Leipzig,Bundesliga,MF,2023/24,20,2150,10,0,10,5.1,50,RB Leipzig,Bundesliga,MF,2024/25,21
+Yacine Adli,2000,1407,1,0,1,0.3,Milan,Serie A,MF,2023/24,23,1219,4,0,4,1.0,14,Fiorentina,Serie A,MF,2024/25,24
+Yangel Herrera,1998,2107,5,0,5,4.9,Girona,La Liga,MF,2023/24,25,2257,4,0,4,3.6,39,Girona,La Liga,MF,2024/25,26
+Yann Aurel Bisseck,2000,904,2,0,2,0.9,Inter,Serie A,DF,2023/24,23,1553,3,0,3,2.6,21,Inter,Serie A,DF,2024/25,24
+Yann Gboho,2001,1193,3,0,3,1.2,Toulouse,Ligue 1,"MF,FW",2023/24,22,2333,5,0,5,5.4,50,Toulouse,Ligue 1,"MF,FW",2024/25,23
+Yannick Gerhardt,1994,1630,2,0,2,1.9,Wolfsburg,Bundesliga,"MF,DF",2023/24,29,1518,1,0,1,1.2,15,Wolfsburg,Bundesliga,"MF,DF",2024/25,30
+Yassine Kechta,2002,1849,2,0,2,1.6,Le Havre,Ligue 1,MF,2023/24,21,2096,2,0,2,2.5,29,Le Havre,Ligue 1,"MF,FW",2024/25,22
+Yeray Álvarez,1995,1152,0,0,0,0.3,Athletic Club,La Liga,DF,2023/24,28,1781,1,0,1,0.5,9,Athletic Club,La Liga,DF,2024/25,29
+Yerry Mina,1994,1259,2,1,1,0.6,Cagliari,Serie A,DF,2023/24,29,2569,1,0,1,2.3,26,Cagliari,Serie A,DF,2024/25,30
+Ylber Ramadani,1996,2970,1,0,1,1.0,Lecce,Serie A,MF,2023/24,27,1807,1,0,1,0.6,17,Lecce,Serie A,MF,2024/25,28
+Yoane Wissa,1996,2493,12,0,12,10.6,Brentford,Premier League,FW,2023/24,27,2919,19,0,19,18.5,90,Brentford,Premier League,FW,2024/25,28
+Youri Tielemans,1997,1622,2,0,2,1.3,Aston Villa,Premier League,"MF,FW",2023/24,26,3026,3,0,3,2.5,40,Aston Villa,Premier League,MF,2024/25,27
+Youssef Maleh,1998,2602,0,0,0,1.6,Empoli,Serie A,MF,2023/24,25,1510,0,0,0,0.9,17,Empoli,Serie A,MF,2024/25,26
+Youssouf Fofana,1999,2697,4,0,4,5.0,Monaco,Ligue 1,MF,2023/24,24,2504,1,0,1,1.3,36,Milan,Serie A,MF,2024/25,25
+Youssouf Ndayishimiye,1998,1712,0,0,0,1.2,Nice,Ligue 1,"MF,DF",2023/24,25,1932,3,0,3,0.9,11,Nice,Ligue 1,DF,2024/25,26
+Youssouf Sabaly,1993,1046,0,0,0,0.1,Betis,La Liga,DF,2023/24,30,1581,0,0,0,0.2,5,Betis,La Liga,DF,2024/25,31
+Yunis Abdelhamid,1987,2781,4,1,3,2.6,Reims,Ligue 1,DF,2023/24,36,1033,0,0,0,0.2,2,Saint-Étienne,Ligue 1,DF,2024/25,37
+Yunus Musah,2002,1478,0,0,0,0.6,Milan,Serie A,"MF,FW",2023/24,21,1571,0,0,0,1.9,22,Milan,Serie A,"MF,FW",2024/25,22
+Yuri Berchiche,1990,1930,3,0,3,0.7,Athletic Club,La Liga,DF,2023/24,33,2044,0,0,0,0.6,16,Athletic Club,La Liga,DF,2024/25,34
+Yves Bissouma,1996,2068,0,0,0,1.4,Tottenham,Premier League,MF,2023/24,27,1408,2,0,2,0.6,11,Tottenham,Premier League,MF,2024/25,28
+Zito Luvumbo,2002,1946,4,0,4,4.0,Cagliari,Serie A,"FW,MF",2023/24,21,1606,2,0,2,2.1,23,Cagliari,Serie A,"FW,MF",2024/25,22
+Álex Berenguer,1995,1592,7,1,6,4.4,Athletic Club,La Liga,FW,2023/24,28,2339,6,0,6,6.0,51,Athletic Club,La Liga,"FW,MF",2024/25,29
+Álex Grimaldo,1995,2784,10,0,10,5.7,Leverkusen,Bundesliga,DF,2023/24,28,2636,2,0,2,2.5,44,Leverkusen,Bundesliga,DF,2024/25,29
+Álex Moreno,1993,1031,2,0,2,1.1,Aston Villa,Premier League,DF,2023/24,30,955,0,0,0,0.2,6,Nott'ham Forest,Premier League,"DF,MF",2024/25,31
+Álex Suárez,1993,2562,2,0,2,1.2,Las Palmas,La Liga,DF,2023/24,30,2460,0,0,0,0.5,6,Las Palmas,La Liga,DF,2024/25,31
+Álvaro García,1992,2475,6,0,6,6.2,Rayo Vallecano,La Liga,"FW,MF",2023/24,31,2559,4,0,4,7.6,71,Rayo Vallecano,La Liga,"FW,MF",2024/25,32
+Álvaro Morata,1992,1904,15,0,15,12.9,Atlético Madrid,La Liga,FW,2023/24,31,1099,5,0,5,3.9,27,Milan,Serie A,"FW,MF",2024/25,32
+Éderson,1999,2869,6,0,6,3.5,Atalanta,Serie A,MF,2023/24,24,2881,4,0,4,4.1,39,Atalanta,Serie A,MF,2024/25,25
+Óscar Mingueza,1999,2998,2,0,2,2.6,Celta Vigo,La Liga,"DF,MF",2023/24,24,2729,4,0,4,1.5,33,Celta Vigo,La Liga,"MF,DF",2024/25,25
+Óscar Rodríguez Arnaiz,1998,967,2,0,2,1.5,Getafe,La Liga,"MF,FW",2023/24,25,1330,1,0,1,2.1,33,Leganés,La Liga,"MF,FW",2024/25,26
+Óscar Valentín,1994,2692,1,0,1,1.7,Rayo Vallecano,La Liga,MF,2023/24,29,1835,0,0,0,0.4,5,Rayo Vallecano,La Liga,MF,2024/25,30
+Óscar de Marcos,1989,2258,1,0,1,0.6,Athletic Club,La Liga,DF,2023/24,34,1564,0,0,0,1.0,8,Athletic Club,La Liga,DF,2024/25,35
+İlkay Gündoğan,1990,2994,5,1,4,5.7,Barcelona,La Liga,MF,2023/24,33,2223,1,0,1,3.2,27,Manchester City,Premier League,MF,2024/25,34
